@@ -1,8 +1,64 @@
 {
- "actualizado": "2026-12-18T10:44:05.809Z",
+ "actualizado": "2026-12-18T16:38:25.920Z",
  "zona_horaria": "America/Bogota",
  "total": 180,
  "items": [
+  {
+   "titulo": "Familias campesinas de Medellín alcanzaron millonarias ventas en 2026",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEwwNVRuZUxKVnpYUTBHVmJ5ZXJQZUJjQkR4NUV6T09rSEs3VmY5eUdFNnFiS1hxbTl3MzJDZDNCM2tTVGhMc0pNRnd6WndBaE5rQVZ5WnhRWmp1X2g5TFBMSXBhOVRncEFjNzdPb3BJMDFmd1YyQVRTN0x1TnJIbFNlYzNidEY3eEhvUy1rdFVDMkRwLXQ2Z2gyMWpzaUgwckN3Sg?oc=5",
+   "fuente": "HSB Noticias",
+   "fecha": "2026-12-18T16:32:47.000Z",
+   "imagen": "",
+   "tema": "region"
+  },
+  {
+   "titulo": "Adultos mayores de Popayán recibieron gafas, alimentos y elementos de aseo en jornada de atención social",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVFoeU5VRVBCRXZOYlRHSm5DUUNpSU1hZVozN3ZhNFBKdk1JWms5c0ZSSjVBR3Y2bnk5b1oyZ0d4SzlwWGlyQU1XWGtteWV4NFNHdGNRVi1vaHo0Z0FJd294VTVvV3RraTA1SGgxN3JJck50X0hvdVQ3Vlc2Y1NZUnk5YWdFQnY0NzlzWjl5Um5IM01mMTBNdFhPZGhiNFk4QXdYUy16Uktib24wU1VrWlplREJDQVRWdi1GX29BYmlXU25pU0paWXVPcGpjdw?oc=5",
+   "fuente": ":.Periodicovirtual.com.:",
+   "fecha": "2026-12-18T15:12:57.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Alimentos que bajaron de precio hoy 18 de diciembre 2026: ofertas para la novena",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGJyNUNiem1XMHZTWnE2VDhqVzNDRmVJOGdLU1c4NFZaMW40QTM2cUx1cmRkVHhKQnRTYjhFT2xOdUhzcUs1ZE5ILXpPNkRtM0pmUkNqc041UHh2Sm1INm5nMGM4T01uc0FRcDVhVHpOQXlCcUs5OS1HRl92dUlVYU8wcDRtdjZySjF6c2xfckFYcG1Lb0s5bGVBQ2Exb0ZtdVZnSElRck9WTFhKNU1OSkhqcFd5WjV6YW92SEgxV00zQQ?oc=5",
+   "fuente": "Publimetro Colombia",
+   "fecha": "2026-12-18T14:52:52.000Z",
+   "imagen": "",
+   "tema": "campo"
+  },
+  {
+   "titulo": "Gobierno desmiente que muertes por desnutrición en menores de 5 años en La Guajira aumentaran un 250%",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbDg0dHA1NXFjVWtOZVlDcjgzMjhKamN0d20zSTZhX0tZeF9fR255VkdtcWYtSTZKWjJ6QlVEZEdyM2JzeUh6SHVwM2laYjljelJfZkFlUFFKMU0wTWlOVENkQWpDaWhDelRFUkwxaVg4cWxuMDR0ejdwR2ZRcVBOdENGcW1GMmE3T0doR05fcGdvSkpXbzFhcDc5NUpZYUc1UTJKS0VTdkoxZTBER3JFU1NMRkd0aWp5X0JTTmJudFczRnZhQmF2bEl1MEF0TjJu0gHWAUFVX3lxTE41MWh3dndCX2hwcHladHg2M2J5a0xPaDlfcVExWnFpMmFidjExeVJEaUwyaUJOVEtWaU9vaXR3aHVWZm1ZMkJ2Y1Rxb2w1WlhfMVZNMGZFcDd1OGYtaFBkYjlIcUM2SUJaa0RBUWRpNnFfbDJCZ1JPaWQ5UEp6aXhuZVJfaTRpV0tQaTJNSDlaMWdLaFRhN1dlZHdYdkVMbnhxOW4wS2Q4a3gyMFMzWGhNWldCNmJNenFQZ042aXNLTXByeWxqd3d6OWg4bVh0UG9kS1NJZ2c?oc=5",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-18T14:40:36.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Ministra de Educación posesiona a nueva jefe de Control Interno de la UApA y reitera la necesidad de proteger los recursos del PAE",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPVlc2M3hBcDRPeDdtcWpqWGV5Sm9MbDg0aWVKTHNVUUtxOWRmQ2xFbElyMEZpZ3U3cWpEX1k4d081VmtfT3hoa093WUszaU15b21kTG1rb0V5bFVXMlFIVFNxanlVaGNZbVVqZ21zZGhsTEZqVUl4TDdfdGd3elkyNG16T0NqaFJaTDhHMmVKMVVpN0Z6UU5JWnIxYXpZUmI0X1hyMGtjUUhRSVIxblloRzFyUjN3RHdZbS1JSk8wUUZVZDlObFdPTEhuTG84dXpqUUdPaHdsMXJhNEZfSmVPaHJFTzNTNkdZUldkaUtVbGdELVFadXBpR19IQ0NsYXoydXdEa29idksyS1BDQ1RCZlR2aXdYclJwTlNFMUtIeXhsdWprT3c?oc=5",
+   "fuente": "Ministerio de Educación Nacional",
+   "fecha": "2026-12-18T14:34:53.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "Alimentación durante las fiestas: disfrutar de la comida y cuidarse también pueden ir de la mano",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb2M0Y3drYmRldzFPbkFkR1VzcGszeDZ6UjFuOXlKYlRqN1huVVFEcXRLUmc3ckd1Tjl5dncxRTRiMHdZcUdkSXpGbVUtRmF5aXhKYVo1MklSMy00aEZsREkzM2RaWlFTZGZFb2J2SlZON3BJN1Y2SUE2cV9IbmtyMi1BZXZhc1JDQ3RuOVFiMFlqLVBrSFRONGRhYThndm41OGltUFAtMVVwaDZTaGhrVHhQbzZXM2twT0tWY1JFYkRRZDRqS3UwRmVEM20zY25MeThCV2FWUFItQzVpWFJyRlZLZG9CQkhIa0phcy1DYlk?oc=5",
+   "fuente": "Revista Noticias",
+   "fecha": "2026-12-18T14:31:39.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "La Agencia de Seguridad Alimentaria lanza una alerta por la posible presencia de semillas tóxicas en un pollo a las cinco pimientas que se vende en Carrefour",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWWI2N0ptOXZlem9ldzVGeU9VSmNxT3IzdjBQa2FsQ2hHa2VHZExXaUJONjFOeGItX2RXV1JzYkxqSlM4czMzVmUyT3lvZkFUTmxTNjhXQlJwdDBtNGpndTdHQllySmtJbkR5SjJnZVFiS2dOWWFoM19OZUtOeV9sMzhUU0tyNEtMVzFJUzBibDlyelR1YUIzOVNXemVCSENRNGxXV2xTRVZUYTZUekFpQjJFT1pKcVBZTlhYUmRZdHhBMHJfUmF1Q1F2TGdhLTNLS3ZtZ0ZkRkJMR0ZxLU9nWjlfeVh6N1VNalBKSXBCTW83WmwwdkVrb2JtX3pEQWhEcjRYSWx0LTE0VnpMRGdFRmxWNGo2VXJxZS1HeGJFc242Zk5DelRB0gHCAkFVX3lxTE1Pc0kyV3VaZVR0WUhMeUg2RW5BSTFwYjlNMVMxU3N3c1ZCU3dPTk82eEJVYzJyMGQ0VHpHYmUxOU9CWDNBLUg2UFN6YjRZRkFMal9ILVRfdGxFNnFZN2wxTFR0WTFVS2otVm1panF4RUsxRzJqeUktaHBOUUN6MjZ1U0dyWmZVRWJ4WExmcWdlSkVKX3ozR09SLTREODFNRk15V0QxR1Iza3h2amxFR0dZZzlxQlhvWWJDUjZsd2d1SHEzZWdNeC1hb0MwZEF1a3E2M1VKQ1BrTUk2Nmp6c1hUWkd4dXduVXc3aXJneWFnVXphVVdndkh1QlRyM0Jwd3ZBRjYtQmhhTGM4NUk5emI5U0pJMVMxMnRPU1lmYkVXYUVqVzhXSU0xWXIxWHhvMU1FX3dYSGZVNnpjazNkakZVWXc?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T14:00:00.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
   {
    "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVRpeWQySUVHdExpZ3BHcHFab3FCeEZmVmliTFdCc0FQb2x6N29UUFRYODVfdnU0QnRqWlE1SkZuLWZubU1rLXQ0NE1YSF9ITHdqLXNXSmpkV2Q3YjhXY2lpZ3pzSU9KU01iOVhsS1lHX1EwUXJrTFh3bXAwTFZlTVdVU3BzZHFBOXNKOExzUG5GZUI5UW1XOA?oc=5",
@@ -26,6 +82,14 @@
    "fecha": "2026-12-18T00:18:00.000Z",
    "imagen": "",
    "tema": "programas"
+  },
+  {
+   "titulo": "Las interrupciones en el estrecho de Hormuz ponen en riesgo la seguridad alimentaria en las economías dependientes de las importaciones",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjRqWGNtY1ppTFUyRjEyU2dXM1pjSHdmc1NRcGUtMEpVRC1uanNVZXNxRGpKSi1jV3FsQnRyMDhYT3JfcTlXLVg3U29VUHp3SWpWWl9Ed0tGeV9OYzEzN1dHYUVnVEx4S25HVWtaazYzeFV0SnlKOHgxNW11MUIwQ0MxRWJnYV8wVTdxcVlxQW1CSTFZQk9sV3ViSk9DS1Fmc0pES2VGYWRsSEtlUHJON1pwRkNTTS1pYmc?oc=5",
+   "fuente": "UN Trade and Development (UNCTAD)",
+   "fecha": "2026-12-17T23:00:00.000Z",
+   "imagen": "",
+   "tema": "colombia"
   },
   {
    "titulo": "Avanza un renovado pedido de declaración de emergencia alimentaria",
@@ -620,9 +684,17 @@
    "tema": "colombia"
   },
   {
+   "titulo": "Cuentos sobre alimentación saludable para aprender a comer bien",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQW83WTRaaklNdHJOclVGTHZXclJRUVNIVm9kZGp5V3Y3VlVYekNDR19tYzhkZGJJdWltM1NzcTZLc2ppNmV5SDRBWHFJN2lJaExmV2VaQk9adXFsRTcyNzVEZURia2JpdEpfQVZTZmxKVS1FZDJ6YnpNVm5oTVFLWUl4TFJLYzl1NkFWRG9jcElBNHRQWjF2Ukdad1NOWWQy?oc=5",
+   "fuente": "Sapos y Princesas",
+   "fecha": "2026-12-16T08:00:00.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
    "titulo": "Alivio tributario y seguridad alimentaria",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeVBtYW1uN1BMRktjdkhreG81bE1ITmo1TlFUOGk4akdQaHJfQml6SUMxX3lOVGVtcmFSdVZDbUN3ZVJpOVlOZVhNbUlnTHJCWERFc1JVa1NlQ1JLTzk4MzcwZ1JhQUxhTW5OWmxpVWc4TDd2Vmd6cVY4VEh3WHAxSjltUlpsd0dlaWlKVmNEc1g5cWN0SjFPVkRsVUN4cV94ZGlyRVFIcXpXVEpma2FRU19B0gGyAUFVX3lxTE5rZ01idkNiblJ6UWdsRWtDTkgwcXI1MHV0OXIyODVZSDVXYkNMNEZqM19OU0dqdW9IRWdGMW9jTkpxYWVhMWNkMm1EU1ZDVXlHVndBbG51cHVuclRlLVk1bTQ3ZzNzNjlyZVlnNVE5eFZieTFRYkVsWkpaNFR6ZGRxOXVNQU9kZ21ZU0ZHN0oxNzc3b2FyejQxVXRWR3FpbWgtdVBVemRRTEE2M0t4cUozTWc?oc=5",
-   "fuente": "agronegocios",
+   "fuente": "Agronegocios",
    "fecha": "2026-12-16T05:01:20.000Z",
    "imagen": "",
    "tema": "colombia"
@@ -690,6 +762,14 @@
    "fecha": "2026-12-15T22:30:47.000Z",
    "imagen": "",
    "tema": "campo"
+  },
+  {
+   "titulo": "El Niño en Ecuador: ¿cómo funcionará la nueva mesa de seguridad alimentaria?",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEl4UW1pU3piRHVLb0p4LUFMUVJEYUc2U01wa19zVnBDX1E0dlRjRGZRNGRjRlN4alY3MGp1LXk3ei1Md0Nka0xXS19RbkM0aUxURkdXbHBrLS16SERPUGhJZHBRRkNITllPU0Rmd0Nkak9QODVvLXBwaW00bVBCVTdZZjg3VnhyV1paTW13RUlaRTEzQVRLRllnSF8tbHJhOTNKWHFqd0U5Q3Y2YW5SU0V6V0wzUQ?oc=5",
+   "fuente": "El Diario Ecuador",
+   "fecha": "2026-12-15T21:47:10.000Z",
+   "imagen": "",
+   "tema": "mundo"
   },
   {
    "titulo": "Crisis humanitaria en Pakistán: 14,7 millones de personas enfrentan hambre aguda por sequía y factores económicos",
@@ -1068,6 +1148,14 @@
    "tema": "campo"
   },
   {
+   "titulo": "La crisis alimentaria en Afganistán amenaza el futuro de miles de niños",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjVvNHhJajdoNnkzZElrc1pvWXpFYmd6OUxmZXFzUlN4TTVWTV9LSG9ickN5Y1BlMUNZbzVRMVE2Slpva0dRSEJJd01mSS1CbllrLURGZGNsOF9fbHRrMURqa1ZIR1NKZUxVTFRKRXFMNVBIWTBaRmVkd2Rnanl4ZA?oc=5",
+   "fuente": "GNDiario",
+   "fecha": "2026-12-14T14:30:00.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
    "titulo": "La crisis alimentaria en Afganistán obliga a las familias a casar a niñas de hasta tres años para sobrevivir",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjVvNHhJajdoNnkzZElrc1pvWXpFYmd6OUxmZXFzUlN4TTVWTV9LSG9ickN5Y1BlMUNZbzVRMVE2Slpva0dRSEJJd01mSS1CbllrLURGZGNsOF9fbHRrMURqa1ZIR1NKZUxVTFRKRXFMNVBIWTBaRmVkd2Rnanl4ZA?oc=5",
    "fuente": "GNDiario",
@@ -1354,94 +1442,6 @@
    "fecha": "2026-12-12T15:55:00.000Z",
    "imagen": "",
    "tema": "programas"
-  },
-  {
-   "titulo": "Inflación de alimentos en Colombia: estos son los productos que más suben y bajan de preci",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUQ0UnhHMF9YbUF0bG9CeTRuMllXSjZpSXlxUy11X2pFOWVWT0JlMjBxQUVzMFpGU0gwM0haaE9PN2VhQnNkY2VsM1U0NWxQRHlibnl6UWdKVy1Lcm9IeFlJeGFXeFpLVEo2dnlvNjRxR1lFTTVUVGJ0ZmFEWmtMQUNiVmZPS2EyR0ZTUU53TUprZzBLcW45MHpiZkpWVWFnQ2VxWWh4OEJwcEVyNFZqRHcybC1YSGlIQWZSUlRVYkt1dUkwRVZiRmN1Yk4?oc=5",
-   "fuente": "Diario del Cauca",
-   "fecha": "2026-12-12T15:42:52.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "El impacto de El Niño en la agricultura puede durar años y requiere \"anticipación\"",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm5wMmt1Y1ZwcUNid1lxZW1JSGNyZFVUTjdQSXZMT0xEeWVpazdKS3laWTZmX2hkaWI2bHpmdmxCNWkxZ2JSWUlBTnNGRUo2dm9KR0duVk5HU1dHZW1mTGpEUWxfM1JXX2FVMi1ORlFrX3NaVGZfRDFtei11ZC1NSXBqQkFqMjBKUl96dmMtaU5Udkpra1JESWk3dV9uTEs4cHN2ZlhRV3UwdTNLT1VGVXhIUG5BcTlmUmk3VTczSmxaby0wWE54WWEzN0xTbFHSAc8BQVVfeXFMTVJucDJrdWNWcHFDYndZcWVtSUhjcmRVVE43UEl2TE9MRHllaWs3Skt5Wlk2Zl9oZGliNmx6ZnZsQjVpMWdiUllJQU5zRkVKNnZvSkdHblZOR1NXR2VtZkxqRFFsXzNSV19hVTItTkZRa19zWlRmX0QxbXotdWQtTUlwakJBajIwSlJfenZjLWlOVHZKa2tSRElpN3VfbkxLOHBzdmZYUVd1MHUzS09VRlV4SFBuQXE5ZlJpN1U3M0psWm8tMFhOeFlhMzdMU2xR?oc=5",
-   "fuente": "Telemundo Nueva Inglaterra",
-   "fecha": "2026-12-12T15:30:53.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Banco de Alimentos de Cúcuta recuperó 1,9 millones de kilos de comida durante 2026 y busca",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVXJmcy1UUlNDZWlzNlN4MUx6cVBvd1N1OGNfU09JYm9VRTBJNlNpOERhVU9UTGFsQ3I3NGVacHpFak9Fc0k0Sm5NOGw1UWZFWlplSHczSFhrXzAxOVNCa1UwRHhNdFdrcmxCcEdFcVJVelU0WFdXX1NMekVZdDV3NENnV0R2VG5XMWt5R2Z3a0ZXOXlPMTdHSDZraTBzb29XWHIxQWJ2YVZXUWtndHpSek1pLUdWbjM0YUJpSGtoV2drV3lD?oc=5",
-   "fuente": "Diario del Sur",
-   "fecha": "2026-12-12T15:24:07.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "James Rodríguez pide un 2027 con más hambre en Nacional tras un semestre sin títulos",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZsV1BBQlpnLUtGVVQ4Tkt1Q1BENGMwYjZPbEJLaUQ2ZWxScUFkQURWV0k4dkVPdXhZaHBaLWJMemZlVnhDaG9Ma2tTN094encxcHVzMkEyR2NlUGl2WG1OaUVaNkE1TGc4c1JRX3RUMWx4YTZhQ0g0NmVfVFp6RWRXYV92bnhPYzNlRGpKLXlyVFhoZ2l0cGJFdXE0RWFtRV8yd191di02d2czcDd2SWxlaUpXTkowUmlBMVdOdUxPbS0xVkZwLU8wQ29MREw0ejVrTWdMMlg5clJaSnlOTnBiRHVaSzFYNGJ1SQ?oc=5",
-   "fuente": "El Futbolero Colombia",
-   "fecha": "2026-12-12T15:00:03.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "“En 2027, el PAE debe arrancar el primer día de clases”: ministra de Educación",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HWDJIV1lNSnhic0ZPN3BzMWdneGFWYzRlOGtvQmR1MmhxenFLQ09UTTlKcFFFdy1tQVc4aTNTRWJFbkNHSzVhblRmblJQLUotdGJsTzdxZGJlaUE3aVEzdmgzMnBBNmxVaUlV?oc=5",
-   "fuente": "Don Tamalio",
-   "fecha": "2026-12-12T14:08:33.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
-   "titulo": "Gobierno destinará $2,97 billones al PAE en 2027: ministra de Educación hace llamado a alcaldes y gobernadores",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQmFlN3pnY1VVSjRhZE11R09PTTkyMGZjaWpwd0VjV3pvbHNNU0dVZGY2NE5fZ0pQWTFWY2N1Sk55UWs2ZU9UU2QxaWJ1c1FaTUFKeEV0UGs4dlpnLXRkdF9UUm1LQ3p3Y0JyUTlJTnlMclpwb1FjdXpzR2xiMS1SMUtkOW0wbmZWQW0xSlU1ZjBJTGh1U21XWGltU01LamtOSEhXbXRQZzR5RTNlcVRSMFdCVGJqMzhZR1JMeHJHVFEyTk1pNjRNZHZQZnNLQ0ZMQ2xqQjBOYl9uUUxEVzlUeC12LTLSAeoBQVVfeXFMUG9GTUlCTk83S051Y0pZbllKVVd3cHZuVWpVeVJZOWV1MW1BWWVuZXV2aGF2UDV2U095TjNhTHRxQURvaXNURUIwNXo0QjBDaUlvQzV4U2h0U0ppSUhXNl8xak4xcm9OTmc0WFJXTlNuVl9mS2ZRS200TDhmdEhodS1ock1IV1dxdTZKU0xJaFFQd0tIcWVfOVRIOHhRTzF0TVU5aFRRN05fMkJfYkdQYXplSFVSMWphUUJzYjczcVRZYXNVZDVvWWllRkRnU1AzR1VUamwtUHhVa0lpRFZ1dF9MZTJ4dnU1eDRB?oc=5",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-12T14:06:05.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
-   "titulo": "La FAO impulsa políticas sociales, inversiones y resiliencia climática para superar los desafíos de la crisis alimentaria",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pRE5hdjlKMldoRTFRWVZXaEN3bzM1MWtMZGVRLXAtZDEzNXJud2lNSW9JZHRsbVIyY2NtR1RPOVpBY19QcDBha2xNUjhMdzFKNVFEQWEzOU5CNnFNQVFuUlpmSkloYVQyZzF0UXZuZUozeG4xMGZj?oc=5",
-   "fuente": "EcoPortal.net",
-   "fecha": "2026-12-12T13:53:18.000Z",
-   "imagen": "",
-   "tema": "mundo"
-  },
-  {
-   "titulo": "A pocos días del IPC de noviembre, los alimentos retomaron las subas, pero hay un dato que anticipa una desaceleración",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHhoeDZ0OW94MlNmRDdfVXJFWi1LWm55VUoyclhFNWZHVkdXWXpHQTFHWDFPWkFmaHdEOVlKRjFhdW5ZV0YydlVVRG51aDlxMXZyMHl6TWZVLUFqS1RNcGs4cTVXengyRGlRT1EyZ3dNc1FOM0szVXFKUTA2YVB4aWljTVVsOXR4aXNWTXBIUVpIRkE4QjQyelozRkItNkxzZ3p1SURzVUpWcDk2Y3pkVzVlUjNYb2NQSWZDZlVwSEtaWS1sWlNXRmFxZVVKTlZ4Wk42dGk1eFZibVJqcTdJ?oc=5",
-   "fuente": "El Cronista",
-   "fecha": "2026-12-12T12:24:09.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Salario mínimo: Gustavo Petro defiende aumento del 23% para evitar el “incremento del hambre”",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX0VKVVZHTGNpRGVGVkZtNXUtSUYwQjdkT0lsamxjSjlKNjU3Nk1JMDE0QTRBNjZuNFhMTGlESm1RWnRlU09UQkRKa1lNb0d6UEV4ak43RU05NUphQ1NoUmc0NW9mRWpEcWNpN08wRHZTa2FzMzVTVHhZR1ZMcEwtaEFJSVJmdHJnMHFOVURCa0F4U2dlOXdGbHJBSzNyOGk4X0tROQ?oc=5",
-   "fuente": "Colombia.com",
-   "fecha": "2026-12-12T12:10:38.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "El impacto de El Niño en la agricultura mundial puede durar años y requiere \"anticipación\"",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ0xPRllCUGdPNE9MVG44Z0hCREFqcG5lX010OUd3Vm5fbFlZLTZxYncwVmhBTWRqSVYxWEJzenQtRjl4TjVzM1QxcGhjZDI0ZHB6cEZIY0I1QV9TOVA4RG1NYjA0dVN0V0pHdGE1dXNNUG9jMktvcFZtODVNMFBZS1FiRlV5Y1oxbFJBNUIwQXVWZmQxZnJlRXZGMmVaWG04Y1oxSGVXZDdlVkRaZW1sdlVBOExMQ0hMZjJHay16Zk1xT2RobmZia0UyVWNfNWdXOWJhQzJWaDbSAfMBQVVfeXFMTkpoZDQxNDZwenhPNHJxdmZQcnFJWFJxMXM4VU5LYWMzMG1fa1pwd2h1cEk0cFNuUHBCVldhcU5QZWotR09OOXZWUnlRaElEMVJFVkdSeFJoNVVkRWRYYmtaSmdMRGU0NmY5R29jV0VkdW94WXdjQ2xQS1ZzMUttX2hnZ01fLUd1em9xSWstbTk2YWFlODhCQkxkOUtBd09OMDY3bG9HLU5IcUJHdjlhY0hvdEdRRU5RVDlBeV9BLVJoSEIxajVGMGdHTThOVjMweXFxWEhmOGdVTUJtT1d6SFFhUVU1cDFjY1lvMHZUVEdMMHAw?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-12T09:15:00.000Z",
-   "imagen": "",
-   "tema": "mundo"
-  },
-  {
-   "titulo": "La agricultura mundial puede sufrir durante años el impacto de El Niño",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOb1FhZ2JrVmpPVG9rc0RLYm5JQm94MzBPOXN4TFZNNVhlSHpoQXFXY0FIX2Vpb1lkQms4Vl9jbV92X3dXc1dPREM3aklXakdfa3g0RV9uaXFMeHp6YUZuTg?oc=5",
-   "fuente": "EFEAgro",
-   "fecha": "2026-12-12T08:27:02.000Z",
-   "imagen": "",
-   "tema": "mundo"
   }
  ]
 }
