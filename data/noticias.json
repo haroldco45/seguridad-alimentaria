@@ -1,13 +1,45 @@
 {
- "actualizado": "2026-12-18T20:56:59.751Z",
+ "actualizado": "2026-12-19T00:13:25.876Z",
  "zona_horaria": "America/Bogota",
  "total": 180,
  "items": [
   {
-   "titulo": "Gestor Alimentario de Popayán: $3.929 millones y dudas",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTVURkpTNlpyZGx2ZDV2U3h0UklUcjV4Z3dna1ZOdkZDUnhLMGJObEJocWRuNkxUX0ZObVBROXpna2c3RDRWN05jdTlzMGszV0dqc3JHZW5GMkxzWlpfSXZyc2dFUGt6RXhVTmNwNkxSTTZmd2g2RVQtS1h4RGFFMUJ1SEJjMW8?oc=5",
-   "fuente": ":.Periodicovirtual.com.:",
-   "fecha": "2026-12-18T17:52:59.000Z",
+   "titulo": "Seguridad alimentaria y gastronomía: memoria y futuro",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmpEcU5lMXRWZm1ZcjhWZy1GNm9BM3VNUEhMWTVTbElNaGpjRm53ZFRsaFM1VmZjY1ZiS0hZc3hCbV9oNm55RkRoMG8tcnBCSW0wVDhrTzBmN3JTa2RmeHpnR25PUXJIRkItR0VIY0ZMWnpWMHNoUzhxWF9ibWYtbXlJeE_SAY8BQVVfeXFMT0Vqd1FFSWp4UTlNckc1Q3hDdS13cmtNeHhrR1lsM29qcjl2czNsRk84dkRUSlJTMktiOEFEQmd6SUpaQzVQV3lvU0tSVDU2SkdrcDNLaUljYUlZa0Z0OGMwOG1CMkR4QVlRSW51UC0tWVZEUUxuQUwtaWJ2YTNwelZPbFliUlB0eDZiSzA5OG8?oc=5",
+   "fuente": "Diario Occidente",
+   "fecha": "2026-12-18T23:02:44.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "La ilusión del parque Bosque de Galilea que dejó a los campesinos sin tierra",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVlpIWndHNGRMQzVuUU4tX3JyU1cyM1ZVTmpFWURhcVJleE5UekhmelI2ZFBQT24wTmF0MnRocU9FdmpsemVwQ3BPVGQ5OFd2dUNPYnRPRTl4SHduTkdMMVp2cTNkYklsOUJIUldjTGlXMUo1elctRVNpNkpPNGtqc19BLVlGOUtJb21qTFpEcFFTWkk2T0FmUXBvVUlQY3RDMzdZ?oc=5",
+   "fuente": "Laregion.bo",
+   "fecha": "2026-12-18T21:22:04.000Z",
+   "imagen": "",
+   "tema": "campo"
+  },
+  {
+   "titulo": "Canasta familiar en Bogotá: ¿cuánto cuesta llenar el mercado?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdThXREI2Nk8wZm5yWjdmWWlKUUJ6LXRVSjktOXRERkVMeFN0NGFZeEdyV3djemtrbXlzSDdpaExicjV3ck45RS1DVHlNVVVwdVphUmdSc0NMb1U1WHlPeHF0SkVCR001QjR4RWZyQ25tYV9tVGlZZDNTaFZWblpZSTBPbTFrbnVHZ0xBd2JfN2NXZVpwY1V6SVNYZnhKU1ls?oc=5",
+   "fuente": "Diario del Sur",
+   "fecha": "2026-12-18T21:02:21.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "Alianza entre Bimbo y Misión Nutrición llevó 1.500 desayunos navideños a familias de Ciudad Bolívar",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamhSa2tlMTNnaVhqWk5oblZNR1VHVTFDX2V2Z0xFeHRiV2Q2UXVBSmhpSXo4OWhIX0NBbGhtdENkSjlyQ1VGY3VrZGN4ZzVhVVZSbEI3cm1nWVI0RmltLW15ZEc2bnlZY3J5c3Z3VEJxb0hCeWduQ041V3VUeUZqNHNLSjl2MHBhaVl0S1B0b3BjVFhMNHotaHNQeGZDSFQ1dnp4dmwyWHhRUjN6aUNMZVUzXzV0MEdTbklDQk92ZTlvdw?oc=5",
+   "fuente": "Bogota.gov.co",
+   "fecha": "2026-12-18T21:01:26.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Julio Velarde prevé que la inflación superará el doble de la meta del BCR al cierre de 2026: Los alimentos que seguirán encareciéndose",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYnFlRnM5QUwzWDlMUTMya0x4ajVXSXhwSERhN0RKYzZHclhkY2RTczhYenJ3SEdmazhCVGRJOFdJNXhqUWhBRkgwbnNubUNhOFhHcFBmSWNEU0FrV1hCamJvSjNJNnBQb3JtbHEzN2RKYWswUy1nazZZbVJpTUlCenpQZ2RCM0VfZGNQRDZIVFlWSVp1RGRlRmxrSFpmNHU5ZW1rcWZlYklwemRieVZoZXFKWF9acnFLWXVoM3h6SElMNUdib0YtdWlPTGhyR1R2Y0o4LXNFRC1mcmY2Wm54ME9ZUHhhR001cnQyQjZjcmV1NEZsblhfbUVjZnJnR2RtLVNUOGRFeDNxbUU?oc=5",
+   "fuente": "RPP Noticias",
+   "fecha": "2026-12-18T18:00:39.000Z",
    "imagen": "",
    "tema": "colombia"
   },
@@ -15,9 +47,17 @@
    "titulo": "PAE en Popayán ¿qué justificaría invertir $3.929 millones?",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eHlZTUFBVGhlOUFkd0pocE55SmRiYXVkYUZlYWYtUXV4NFBNTDhtcFZMdVVTS2Y5VE9vVW04bFpWWEx2ZjNWSDhOWVhsQnM4RHNFc25yNjk2T1pBdzE5c1VYQUtaTDZEWEcwQWhlRlVMUzVDYTJiUGRBV25ub3c?oc=5",
    "fuente": ":.Periodicovirtual.com.:",
-   "fecha": "2026-12-18T17:48:08.000Z",
+   "fecha": "2026-12-18T17:52:59.000Z",
    "imagen": "",
    "tema": "programas"
+  },
+  {
+   "titulo": "Gestor Alimentario de Popayán: $3.929 millones y dudas",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTVURkpTNlpyZGx2ZDV2U3h0UklUcjV4Z3dna1ZOdkZDUnhLMGJObEJocWRuNkxUX0ZObVBROXpna2c3RDRWN05jdTlzMGszV0dqc3JHZW5GMkxzWlpfSXZyc2dFUGt6RXhVTmNwNkxSTTZmd2g2RVQtS1h4RGFFMUJ1SEJjMW8?oc=5",
+   "fuente": ":.Periodicovirtual.com.:",
+   "fecha": "2026-12-18T17:52:59.000Z",
+   "imagen": "",
+   "tema": "colombia"
   },
   {
    "titulo": "Alimentación escolar: el servicio de PAE de la DGEIP alcanzó una cobertura del 96 % de sus instituciones durante 2026",
@@ -40,6 +80,14 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEwwNVRuZUxKVnpYUTBHVmJ5ZXJQZUJjQkR4NUV6T09rSEs3VmY5eUdFNnFiS1hxbTl3MzJDZDNCM2tTVGhMc0pNRnd6WndBaE5rQVZ5WnhRWmp1X2g5TFBMSXBhOVRncEFjNzdPb3BJMDFmd1YyQVRTN0x1TnJIbFNlYzNidEY3eEhvUy1rdFVDMkRwLXQ2Z2gyMWpzaUgwckN3Sg?oc=5",
    "fuente": "HSB Noticias",
    "fecha": "2026-12-18T16:32:47.000Z",
+   "imagen": "",
+   "tema": "region"
+  },
+  {
+   "titulo": "Banco de alimentos recolecta más de 2,000 toneladas de donaciones durante el fin de semana",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVB4WEhSV3I1dkg0SDFXSU5TTnB1X0ZVLTMwVWNIOUVRZlhlSEwxeUF0cmF0VjRrNkZ5bVdqbUxOMEw2R0N1b2MxekM0RmdiT2xmUnhoQV9OVEdnWF9TTUZWOS1ZNWQ2SVczazR2aXRySGdLSDJqa09vc1Ezdnp5dS1BSGV3RU0xc0NEU0FoSFp2dzdCOURzNHU2bW1RNkNBaXNjUmhR?oc=5",
+   "fuente": "Portugal Resident",
+   "fecha": "2026-12-18T15:30:10.000Z",
    "imagen": "",
    "tema": "region"
   },
@@ -100,6 +148,14 @@
    "tema": "colombia"
   },
   {
+   "titulo": "Bajaron la papa pastusa y la criolla en Corabastos: precio de alimentos hoy, 18 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR0RZTl9qMlJlb3J5WG85dDVEeDJVWEdfUmI1LTBGRWx6cUYyZHpLV1pBZGpsNTNWalUzWVhuZDlSTGVQN1lMSVBYQm1fN2oxSjZFZGc5SjRMajBKTVA0REVhQUFObW9fcXhEaG1Uc0paNmFCa0lJbktVMDl2U283aDFmWnZLUDBkUjlxUDhBYV8zYlZCWjhKaXZpbUtEeTg0bkFmT3lxOXFTemYxcmx0bzhVOFhqWlotVThzcUE3UkNoeWRJQld5Rl930gHKAUFVX3lxTE1kY200d3VMdk0yNllyQUlWX2Z2VXp0eXl4X2tKS1ZFVTM2d1ZKVDF1SWxnQXJHcjRSYjgyRE9Fa0Z2emZWVmRSVzBPSUhjNExYcFlNRWFwemRqNEZjWkZxcEEyQjhrcXdabGpKSnFScG13SXl2V1BsWjJjUnFUcllCV2NOWGtZMHRiWlFlSTJ3WDFEWVQxNS1TLUZmOHJtUUtxVVd3M0FydDFnbnp1Y0MtUjVHcUw4Z3p4R2swcWNNQ3gwMUctV3VidXc?oc=5",
+   "fuente": "Alerta",
+   "fecha": "2026-12-18T12:18:12.000Z",
+   "imagen": "",
+   "tema": "campo"
+  },
+  {
    "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVRpeWQySUVHdExpZ3BHcHFab3FCeEZmVmliTFdCc0FQb2x6N29UUFRYODVfdnU0QnRqWlE1SkZuLWZubU1rLXQ0NE1YSF9ITHdqLXNXSmpkV2Q3YjhXY2lpZ3pzSU9KU01iOVhsS1lHX1EwUXJrTFh3bXAwTFZlTVdVU3BzZHFBOXNKOExzUG5GZUI5UW1XOA?oc=5",
    "fuente": "Minuto30",
@@ -116,7 +172,7 @@
    "tema": "programas"
   },
   {
-   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
+   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHF4Vkdzei1aRUNBc2ZvYkhMdDhGTWRsaHQ0cnowYXAzaVFiLUZzVEQ0bkVlalpoMGs3cGdjX2w4Tmh1djVrNW1lWWhIWXhuV3hvejdsS0o0SzJFWnpQc3ZjbGVuZGVMT1NTV3VoaFdQYV9XR2NwNXJ2aGR1T0I1aWVPaHlRSUg5dVVQaFZ1bHg1cE9Idl9rQnVjUmo4TEwwSktleC1FQWZiT202c2JLdg?oc=5",
    "fuente": "Diario del Sur",
    "fecha": "2026-12-18T00:23:38.000Z",
@@ -124,10 +180,10 @@
    "tema": "programas"
   },
   {
-   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW5BWFViWXo3MkhCc2xGeks1d19KeHhUVDBza2xaV3Y2NUh3bEpOMXRpTkxoTVVyZE9acFFWSk9VTGlQZ19scmpMOUc5MTd3V3N2Nk9GSGtUeTBMOTM3ckVNZnhVOGc1V2l6amRvbUpQd2tVOWdoQ05QRWFZc3h4b1VXXy12QUs0eFlqcEFJN2tfXzZsX0VJc2d1ZWoxbFBTdTdfTDlwVUk3Zw?oc=5",
+   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHF4Vkdzei1aRUNBc2ZvYkhMdDhGTWRsaHQ0cnowYXAzaVFiLUZzVEQ0bkVlalpoMGs3cGdjX2w4Tmh1djVrNW1lWWhIWXhuV3hvejdsS0o0SzJFWnpQc3ZjbGVuZGVMT1NTV3VoaFdQYV9XR2NwNXJ2aGR1T0I1aWVPaHlRSUg5dVVQaFZ1bHg1cE9Idl9rQnVjUmo4TEwwSktleC1FQWZiT202c2JLdg?oc=5",
    "fuente": "Diario del Sur",
-   "fecha": "2026-12-18T00:18:00.000Z",
+   "fecha": "2026-12-18T00:23:38.000Z",
    "imagen": "",
    "tema": "programas"
   },
@@ -356,6 +412,14 @@
    "tema": "mundo"
   },
   {
+   "titulo": "Desperdicio de alimentos en Navidad y Año Nuevo: las soluciones que ofrece la biotecnología agrícola",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQmJSQjlIdHBwSV91aEszYkZFcUtxQnNaMFZSRlRoNWhkRzl0aVB4MVpYdFJ3ZVZwaXI1WDMyOWRFNDdfMUhqdjBod2NhYzdjb3pFako4Rjh4UG1JU2lfYnRNOW1MQ2ZzRW9OSlptT29nX0NOcTJOTDZnWXFFcEIxTlZLWGQ0M0dhemxkX1oxd1k4bHpiVlNvZTB2Z1NGMGNZZkZrbl9aaVA3YTE2Ynlkb2hOa0d0X0hwWHRDMWFkbnFNNGRpOEd0OTBnd2lzOWFHRG1GRy1oM1BPZw?oc=5",
+   "fuente": "Portal Agro Chile",
+   "fecha": "2026-12-17T12:41:11.000Z",
+   "imagen": "",
+   "tema": "campo"
+  },
+  {
    "titulo": "Emergencia alimentaria en Cuba: la ONU señala las sanciones",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44dkg2WkJoSXJKRjJRRTEtendNOWpIOHBmMXhwVmxPQ01XNzdGLWwzejJSajg3WnVURURKbE04WE1Ic1VwREdEZWpOb1dWU0Y1eW9wVlpIRU1iVlhCU0tfcDdwSnFrS2FJT2V0Mk9zVjY1NUk?oc=5",
    "fuente": "Cubanos por el Mundo",
@@ -394,14 +458,6 @@
    "fecha": "2026-12-17T10:27:59.000Z",
    "imagen": "",
    "tema": "colombia"
-  },
-  {
-   "titulo": "Desperdicio de alimentos en Navidad y Año Nuevo: las soluciones que ofrece la biotecnología agrícola",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMWNBNkNEM2dxX1JkUWc5b1VPdVpkZ1N3LWwxNUZETHpQMk5HYWhoTjJGWW14ckZrU0IxQjU4RWp4WFEtay02clFmcFdYb1pDNVdUUzh4SHhNQ1NENFU0YkUtbTUwWTUtak1qZnZKNTVKckcteVNlUnNSNmZoUms4cEJsLVVNX1pILUFQMDFSZTV5LWZ5QXktYUR1bTlWWWJVSDNMMjJJdEFDU0xOd1p5Y2F1Mmd0SnR0MF9tOWNZMFhKMURJVWg2VlFacGbSAdQBQVVfeXFMUFpTaG5WNXJJOElQRDZVME41dFptRW9tWmN0YjdyZlJwNUxXWFRqQUlJYk9JZTFPZTJobkdCOHZteG45ZGZYX1p0SGpXUWtiRVBRX2dUa3lmMER4Y2dhUHljdF82aEpJY0RVRHl2Z3dPaHRENUpXbzNxWDhNTnBuSXFQb3V3aUlYSjZUYUZzb2xqeGpUZW10b3FZbmJLdXZoa0RTM21GTE9QMUR2bkdsRmJVbW0xWWFwcVN2dmVveEVpNzNkUW1NQ0RnNTR2alJLSDVFSEE?oc=5",
-   "fuente": "trendTIC",
-   "fecha": "2026-12-17T09:00:00.000Z",
-   "imagen": "",
-   "tema": "campo"
   },
   {
    "titulo": "Comedores comunitarios: la economía real tiene otra cara",
@@ -742,7 +798,7 @@
   {
    "titulo": "Alivio tributario y seguridad alimentaria",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeVBtYW1uN1BMRktjdkhreG81bE1ITmo1TlFUOGk4akdQaHJfQml6SUMxX3lOVGVtcmFSdVZDbUN3ZVJpOVlOZVhNbUlnTHJCWERFc1JVa1NlQ1JLTzk4MzcwZ1JhQUxhTW5OWmxpVWc4TDd2Vmd6cVY4VEh3WHAxSjltUlpsd0dlaWlKVmNEc1g5cWN0SjFPVkRsVUN4cV94ZGlyRVFIcXpXVEpma2FRU19B0gGyAUFVX3lxTE5rZ01idkNiblJ6UWdsRWtDTkgwcXI1MHV0OXIyODVZSDVXYkNMNEZqM19OU0dqdW9IRWdGMW9jTkpxYWVhMWNkMm1EU1ZDVXlHVndBbG51cHVuclRlLVk1bTQ3ZzNzNjlyZVlnNVE5eFZieTFRYkVsWkpaNFR6ZGRxOXVNQU9kZ21ZU0ZHN0oxNzc3b2FyejQxVXRWR3FpbWgtdVBVemRRTEE2M0t4cUozTWc?oc=5",
-   "fuente": "Agronegocios",
+   "fuente": "agronegocios",
    "fecha": "2026-12-16T05:01:20.000Z",
    "imagen": "",
    "tema": "colombia"
@@ -834,14 +890,6 @@
    "fecha": "2026-12-15T21:19:20.000Z",
    "imagen": "",
    "tema": "mundo"
-  },
-  {
-   "titulo": "Alianza entre Bimbo y Misión Nutrición llevó 1.500 desayunos navideños a familias de Ciudad Bolívar",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamhSa2tlMTNnaVhqWk5oblZNR1VHVTFDX2V2Z0xFeHRiV2Q2UXVBSmhpSXo4OWhIX0NBbGhtdENkSjlyQ1VGY3VrZGN4ZzVhVVZSbEI3cm1nWVI0RmltLW15ZEc2bnlZY3J5c3Z3VEJxb0hCeWduQ041V3VUeUZqNHNLSjl2MHBhaVl0S1B0b3BjVFhMNHotaHNQeGZDSFQ1dnp4dmwyWHhRUjN6aUNMZVUzXzV0MEdTbklDQk92ZTlvdw?oc=5",
-   "fuente": "Bogota.gov.co",
-   "fecha": "2026-12-15T21:00:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
   },
   {
    "titulo": "CVS entregó 100.000 alevinos de bocachico a familias rurales de Valencia para fortalecer la seguridad alimentaria",
@@ -1394,54 +1442,6 @@
    "fecha": "2026-12-13T08:00:00.000Z",
    "imagen": "",
    "tema": "colombia"
-  },
-  {
-   "titulo": "Contraloría alerta por $520.000 millones en obras de abastecimiento solidario (PAS) que no funcionan",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSUFuLXI1QXVfeVFrN19zc3hCRF9ZS2ZPXzFneXNTZWpWMml2dlQxY2pNR081dUstSzN4MXlPNkFTanQ0dUVhU0p3?oc=5",
-   "fuente": "Soacha Ilustrada",
-   "fecha": "2026-12-13T05:18:33.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "“Una Navidad sin Hambre”: comedores, barrios y gremios preparan una permanencia frente a Casa de Gobierno el 23 y 24",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeUd4Y3lGbjZ3UDdhZ3ZSMHlDaFo3bGVLWENQc0lkVU5Ha1E2MDkwczJnZHEzbHdzNlBLYzZvRDRhd2sxU2g5SDFPTEt0SFQ5R3B2djZEdk1BY3pKaXdUbkE4dmQ1aGpIM1p1SzM4RXZ5YnJ6anp5MkVyVC1OWFFsX2ktZ2xIZThsSHJkdzVYd2t3eFk3U0hrQlRUY0dkQ0V6SDE4ejdXVE5LbXQxc1VPZ1pjOTVpTHRZZVJ3b1RSTk8?oc=5",
-   "fuente": "PalpaláInforma",
-   "fecha": "2026-12-13T05:03:29.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
-   "titulo": "Envigado recibió el Reconocimiento PAE Verde",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JekhwOVR3ZG8tRlY5NDZ4RVloV2ZPam5yR0lYQ3hITWJfQ2RwaENhTktsUjhZTUdrODdWWXdFS2xJSDl3QnBlbVJrR0xWcDdpSnlmVzhEYUxPWHZGQUdGNS0yZzN2VVNjY2xsSUsxelJvelE?oc=5",
-   "fuente": "juanpaz.net",
-   "fecha": "2026-12-13T02:08:05.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
-   "titulo": "Hallaron muertos a tres campesinos que habían sido secuestrados en Cajibío (Cauca)",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalRXS0Fzelk5N2xFeGVlSV9MOFJqbVhUdllCcjdLNkpGSTJOUHVuSF93YlJEOU81NkF5cnliMzc5RE44eEFXN3RpeUg5YlRibU01cVItd1F1TGFpWm5uS25CS3NDbENXVXBLSm9XeFJqdmhKeWVibi03Uk1TZ3I5VkNJVl9zc2RZWnRPR3FvZ3c2cHJualVGSW1iem5aekxuN2cyNFBWampPNkhuVm9ETzhleHJuSDA5QUFVdDdUa1VGZW4xRG5TR19JUE5SNknSAc8BQVVfeXFMTmpUV0tBc3pZOTdsRXhlZUlfTDhSam1YVHZZQnI3SzZKRkkyTlB1bkhfd2JSRDlPNTZBeXJ5YjM3OUROOHhBVzd0aXlIOWJUYm1NNXFSLXdRdUxhaVpubktuQktzQ2xDV1VwS0pvV3hSanZoSnllYm4tN1JNU2dyOVZDSVZfc3NkWVp0T0dxb2d3NnBybmpVRkltYnpuWnpMbjdnMjRQVmpqTzZIblZvRE84ZXhybkgwOUFBVXQ3VGtVRmVuMURuU0dfSVBOUjZJ?oc=5",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-13T02:00:08.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "Planes en Bogotá compra en Mercados Campesinos 12 y 13 diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd21uVXhaT3RCbXZQME1KQUVQTERIS1BOSGJBTVcxSlFWU1lLdjFEaHdCUTRsYU5Xai1wbDBycU5pX2NpYVhvYm1xdDRMbXl4Uy0ta3hzaFRQenBDU1N3Qm1aRmJ1eE44b2VpaVl2SzdMcTBnS2U0MWtoTVV2RDFodmNLbjIyUWJyYTROTHVqR251eHowYmJOcmVyT3VjRE5TdmVzcWxRcXV2djE5eUt3NVlxbF9paFM1?oc=5",
-   "fuente": "Bogota.gov.co",
-   "fecha": "2026-12-13T01:56:42.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "Cauca y Antioquia: asesinatos de campesinos y líder social encienden alarmas",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0hYcGdFZ2dQaUc1dFVyblJFSGpJbDhZcl9aM3RLVGxiVGUxTjA4U1h1NFFLVXJTWGZLNmlUS0ZuclIxN2pmbHllb2I2RThKR1Zwa0Q5SDh2QWlMZUpSOG1IX2NVdmZpZG1aa0k2bjFtelhYdXlmSE5zTE9kR21YR1llTWZ4d1VlQXRxRzFJQ25WUWEtUmc1TGVVZUVSMlJNVmN2WFlpTmYyRk5kWW1QOWJBa0dQUzZFVVpaRtIBvAFBVV95cUxQRU9pc0I1OUh6YWR0QnBXMHByOEFGaU13RUdNNTlSN0NiTEJYYVVWZ254VEhlY0M3ZnhJX0hYeVJyNVI1U2VEcEZFbGoxRnd1UGZlbTJMT3dmVmdpTkhyZXBMaGloR1hZVXVseXZOcmlaaTM5YzdfUjBFQ1JiV2owQlhDSFpySkw4X3N5U1ZfSUt5N2xjenBtb1dmMmtPTUlpLXV5bld3cG9MQi15NHhmRFBaTWdNVmRtaHlVTg?oc=5",
-   "fuente": "Noticias RCN",
-   "fecha": "2026-12-13T01:11:19.000Z",
-   "imagen": "",
-   "tema": "region"
   }
  ]
 }
