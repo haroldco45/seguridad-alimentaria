@@ -1,8 +1,16 @@
 {
- "actualizado": "2026-12-19T00:13:25.876Z",
+ "actualizado": "2026-12-19T05:37:02.154Z",
  "zona_horaria": "America/Bogota",
  "total": 180,
  "items": [
+  {
+   "titulo": "La reforma del hambre, el despojo y la miseria",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vSTI0ZFpDVWJxalFYMzRXd2pWWTBaZlR5WXZhanFZTzBfZ2Q2bXNXVDdvSW9oTEl6OUNz?oc=5",
+   "fuente": "Howl.link",
+   "fecha": "2026-12-19T00:44:14.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
   {
    "titulo": "Seguridad alimentaria y gastronomía: memoria y futuro",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmpEcU5lMXRWZm1ZcjhWZy1GNm9BM3VNUEhMWTVTbElNaGpjRm53ZFRsaFM1VmZjY1ZiS0hZc3hCbV9oNm55RkRoMG8tcnBCSW0wVDhrTzBmN3JTa2RmeHpnR25PUXJIRkItR0VIY0ZMWnpWMHNoUzhxWF9ibWYtbXlJeE_SAY8BQVVfeXFMT0Vqd1FFSWp4UTlNckc1Q3hDdS13cmtNeHhrR1lsM29qcjl2czNsRk84dkRUSlJTMktiOEFEQmd6SUpaQzVQV3lvU0tSVDU2SkdrcDNLaUljYUlZa0Z0OGMwOG1CMkR4QVlRSW51UC0tWVZEUUxuQUwtaWJ2YTNwelZPbFliUlB0eDZiSzA5OG8?oc=5",
@@ -12,12 +20,28 @@
    "tema": "colombia"
   },
   {
+   "titulo": "Colombia sube la tasa de interés al 12,5% ante el repunte de alimentos y precios regulados",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0U0bEcybzdFY1o0UmU4Vl9jMjctVXFyR3otTW43YzBPWVp5Y0RwOG5UX05Gd2UyNnI4aU9UZDFXdi1EZzczOGpoaG91RVZRQ2Q2N2dVdlY4dXNIQUx6eWJfWVFRc1ZJRkxLTmNvQ1NyQnlBMlFTTzZTV3Bhd2ZuOWJNeWZnbkRqWVpyWWpjS1FxUQ?oc=5",
+   "fuente": "www.razonysaber.com",
+   "fecha": "2026-12-18T21:23:49.000Z",
+   "imagen": "",
+   "tema": "campo"
+  },
+  {
    "titulo": "La ilusión del parque Bosque de Galilea que dejó a los campesinos sin tierra",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVlpIWndHNGRMQzVuUU4tX3JyU1cyM1ZVTmpFWURhcVJleE5UekhmelI2ZFBQT24wTmF0MnRocU9FdmpsemVwQ3BPVGQ5OFd2dUNPYnRPRTl4SHduTkdMMVp2cTNkYklsOUJIUldjTGlXMUo1elctRVNpNkpPNGtqc19BLVlGOUtJb21qTFpEcFFTWkk2T0FmUXBvVUlQY3RDMzdZ?oc=5",
    "fuente": "Laregion.bo",
    "fecha": "2026-12-18T21:22:04.000Z",
    "imagen": "",
    "tema": "campo"
+  },
+  {
+   "titulo": "La Agencia de Seguridad Alimentaria lanza una alerta por la posible presencia de semillas tóxicas en un pollo a las cinco pimientas que se vende en Carrefour",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWWI2N0ptOXZlem9ldzVGeU9VSmNxT3IzdjBQa2FsQ2hHa2VHZExXaUJONjFOeGItX2RXV1JzYkxqSlM4czMzVmUyT3lvZkFUTmxTNjhXQlJwdDBtNGpndTdHQllySmtJbkR5SjJnZVFiS2dOWWFoM19OZUtOeV9sMzhUU0tyNEtMVzFJUzBibDlyelR1YUIzOVNXemVCSENRNGxXV2xTRVZUYTZUekFpQjJFT1pKcVBZTlhYUmRZdHhBMHJfUmF1Q1F2TGdhLTNLS3ZtZ0ZkRkJMR0ZxLU9nWjlfeVh6N1VNalBKSXBCTW83WmwwdkVrb2JtX3pEQWhEcjRYSWx0LTE0VnpMRGdFRmxWNGo2VXJxZS1HeGJFc242Zk5DelRB0gHCAkFVX3lxTE1Pc0kyV3VaZVR0WUhMeUg2RW5BSTFwYjlNMVMxU3N3c1ZCU3dPTk82eEJVYzJyMGQ0VHpHYmUxOU9CWDNBLUg2UFN6YjRZRkFMal9ILVRfdGxFNnFZN2wxTFR0WTFVS2otVm1panF4RUsxRzJqeUktaHBOUUN6MjZ1U0dyWmZVRWJ4WExmcWdlSkVKX3ozR09SLTREODFNRk15V0QxR1Iza3h2amxFR0dZZzlxQlhvWWJDUjZsd2d1SHEzZWdNeC1hb0MwZEF1a3E2M1VKQ1BrTUk2Nmp6c1hUWkd4dXduVXc3aXJneWFnVXphVVdndkh1QlRyM0Jwd3ZBRjYtQmhhTGM4NUk5emI5U0pJMVMxMnRPU1lmYkVXYUVqVzhXSU0xWXIxWHhvMU1FX3dYSGZVNnpjazNkakZVWXc?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T21:05:08.000Z",
+   "imagen": "",
+   "tema": "colombia"
   },
   {
    "titulo": "Canasta familiar en Bogotá: ¿cuánto cuesta llenar el mercado?",
@@ -132,14 +156,6 @@
    "tema": "colombia"
   },
   {
-   "titulo": "La Agencia de Seguridad Alimentaria lanza una alerta por la posible presencia de semillas tóxicas en un pollo a las cinco pimientas que se vende en Carrefour",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWWI2N0ptOXZlem9ldzVGeU9VSmNxT3IzdjBQa2FsQ2hHa2VHZExXaUJONjFOeGItX2RXV1JzYkxqSlM4czMzVmUyT3lvZkFUTmxTNjhXQlJwdDBtNGpndTdHQllySmtJbkR5SjJnZVFiS2dOWWFoM19OZUtOeV9sMzhUU0tyNEtMVzFJUzBibDlyelR1YUIzOVNXemVCSENRNGxXV2xTRVZUYTZUekFpQjJFT1pKcVBZTlhYUmRZdHhBMHJfUmF1Q1F2TGdhLTNLS3ZtZ0ZkRkJMR0ZxLU9nWjlfeVh6N1VNalBKSXBCTW83WmwwdkVrb2JtX3pEQWhEcjRYSWx0LTE0VnpMRGdFRmxWNGo2VXJxZS1HeGJFc242Zk5DelRB0gHCAkFVX3lxTE1Pc0kyV3VaZVR0WUhMeUg2RW5BSTFwYjlNMVMxU3N3c1ZCU3dPTk82eEJVYzJyMGQ0VHpHYmUxOU9CWDNBLUg2UFN6YjRZRkFMal9ILVRfdGxFNnFZN2wxTFR0WTFVS2otVm1panF4RUsxRzJqeUktaHBOUUN6MjZ1U0dyWmZVRWJ4WExmcWdlSkVKX3ozR09SLTREODFNRk15V0QxR1Iza3h2amxFR0dZZzlxQlhvWWJDUjZsd2d1SHEzZWdNeC1hb0MwZEF1a3E2M1VKQ1BrTUk2Nmp6c1hUWkd4dXduVXc3aXJneWFnVXphVVdndkh1QlRyM0Jwd3ZBRjYtQmhhTGM4NUk5emI5U0pJMVMxMnRPU1lmYkVXYUVqVzhXSU0xWXIxWHhvMU1FX3dYSGZVNnpjazNkakZVWXc?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T14:00:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
    "titulo": "Estudiantes de Nutrición y Dietética de Chile y Colombia fortalecen el aprendizaje intercultural",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcHpnNlZ5NVl6X1pIRGl2cDljUWI3Q3ktbW50NVFQMW1FNXNIZ2RrUC1vci1PVE9KbzhzMk83eE4xbWxVdmMxUG10NE1GeVU2MnVRM2pKVUxiRkpYRWhYangyY1NuTHFYaVlpaGkxang2Smd5MDFRekR1MF9CSnR5QTRfSTBVaEZxQUtoUXRkaUpHc3JfWVJQclZPa2tSMWhrTE9SRExYUjdHX0UyaWxoNWw1QQ?oc=5",
    "fuente": "Facultad de Medicina - Universidad de Chile",
@@ -172,7 +188,7 @@
    "tema": "programas"
   },
   {
-   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
+   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHF4Vkdzei1aRUNBc2ZvYkhMdDhGTWRsaHQ0cnowYXAzaVFiLUZzVEQ0bkVlalpoMGs3cGdjX2w4Tmh1djVrNW1lWWhIWXhuV3hvejdsS0o0SzJFWnpQc3ZjbGVuZGVMT1NTV3VoaFdQYV9XR2NwNXJ2aGR1T0I1aWVPaHlRSUg5dVVQaFZ1bHg1cE9Idl9rQnVjUmo4TEwwSktleC1FQWZiT202c2JLdg?oc=5",
    "fuente": "Diario del Sur",
    "fecha": "2026-12-18T00:23:38.000Z",
@@ -180,7 +196,7 @@
    "tema": "programas"
   },
   {
-   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
+   "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHF4Vkdzei1aRUNBc2ZvYkhMdDhGTWRsaHQ0cnowYXAzaVFiLUZzVEQ0bkVlalpoMGs3cGdjX2w4Tmh1djVrNW1lWWhIWXhuV3hvejdsS0o0SzJFWnpQc3ZjbGVuZGVMT1NTV3VoaFdQYV9XR2NwNXJ2aGR1T0I1aWVPaHlRSUg5dVVQaFZ1bHg1cE9Idl9rQnVjUmo4TEwwSktleC1FQWZiT202c2JLdg?oc=5",
    "fuente": "Diario del Sur",
    "fecha": "2026-12-18T00:23:38.000Z",
@@ -788,6 +804,14 @@
    "tema": "colombia"
   },
   {
+   "titulo": "40 establecimientos de alimentos recibieron sello de concepto sanitario favorable",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVVBJMkp2NWNHVlRERW1vRUxFdW9ROEpHbmdLbnM4R0YxZmoyMzdJR1MxdEF1OFpTMkhSbUZLNV9ZSk5ZYVNJZGlJRHJXdFlEaDhraThMZVRRNVpuS2hNTy01dVlsZEx1all3OGgtYmwxeUVZajZ2b0FWNWgzbEpGVGhPcjhmMlBpWjlvVEpUazBIZ1pHeXo0WkphN0V3Z0VLdTFlU0lxcDRuUXl0bEdmV2ZPUXhTYjlhbFBpdnFZc0xHclpJRXFpdW03TjVnRzE2SEdFOGdFVV9KZXBLeHdpVUZBU0NFUXJEQ21fV1llRVFrMFFLbUp4OA?oc=5",
+   "fuente": "Alcaldía de Popayán",
+   "fecha": "2026-12-16T08:00:00.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
    "titulo": "Cuentos sobre alimentación saludable para aprender a comer bien",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQW83WTRaaklNdHJOclVGTHZXclJRUVNIVm9kZGp5V3Y3VlVYekNDR19tYzhkZGJJdWltM1NzcTZLc2ppNmV5SDRBWHFJN2lJaExmV2VaQk9adXFsRTcyNzVEZURia2JpdEpfQVZTZmxKVS1FZDJ6YnpNVm5oTVFLWUl4TFJLYzl1NkFWRG9jcElBNHRQWjF2Ukdad1NOWWQy?oc=5",
    "fuente": "Sapos y Princesas",
@@ -890,6 +914,14 @@
    "fecha": "2026-12-15T21:19:20.000Z",
    "imagen": "",
    "tema": "mundo"
+  },
+  {
+   "titulo": "La inflación en Cali llegó al 6,68 % y lideró costo de alimentos",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXFWN2ZGMEllOWRGenJwZTVqXzdMQjJlYWFFT3RBbWJsRVB0eVQ4Q3JzaXZ0YjFwSW9tWEc3NGtmVkROSkJwZWxiZlQ3OTdwRlFmNDlQNUFFaHZWaVA0VHVXMjk3ak5SV2MxcW14aFFjR2F3M2Z4LXh6eDdYSWliRkJ0NG5fLWR1UW55RVJRWkVXNzFYbVHSAaABQVVfeXFMT010WE5HMl8xb3VudzRaRDREbUtEbmZxd3l1UnMxVkxKTHYzeVVrY1N2UDFTY3BteWMwQ241NWxlWms0WkJ5VlM2RGdtMU5rN3ZldC11amxLN1o3V3VyWGJVbVBVUUItWlhTVXJKRVhMRXRSYWNBMDNQU3IzWFhOcnRlRUYteVppRE4zWU5pajhYN2ZJSEFoYlVTeS1DaGdqMQ?oc=5",
+   "fuente": "Diario Occidente",
+   "fecha": "2026-12-15T21:11:00.000Z",
+   "imagen": "",
+   "tema": "colombia"
   },
   {
    "titulo": "CVS entregó 100.000 alevinos de bocachico a familias rurales de Valencia para fortalecer la seguridad alimentaria",
@@ -1340,14 +1372,6 @@
    "tema": "colombia"
   },
   {
-   "titulo": "Mercaditos Campesinos acercan el campo a la ciudad",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81NmxnNUpLTzQxdHJPR3R0N05xbk5CNm9IU3NKWktNVWZNcTRHMEU1VGozUlFfN21MQ2dobzZ5ZVF6SkxCSmtHNVZaTkZqdHMwanNaR3pNemhQYnVUMFJ2ZHpnZmZrRlBLUkJYUmZjanpEMkd6cF9DRVd2X3BKUQ?oc=5",
-   "fuente": "Canal 6 Nicaragua",
-   "fecha": "2026-12-14T01:56:20.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
    "titulo": "Cómo evitar el desperdicio de comida en Navidad y aprovechar las sobras",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONXdxTUtPbGo3dVNmQVZadmYxTTZxcDVhWnhFN2s4b2EwSDZCeW80dTA3VnBfbzFUS1oxU1RMWnl6ZVRYUTVKSEUwM1oycURHdEdfWTRTampiRnZkVEVKb2VGZjRpRUNWSGZJam5Ud09TaUVRX0FkY2EwRzZkNDdIMHB6cGJmd2JOd0gtY1pxVDFXVnlkMG9NV0lmT1M4TDVaR1ppZnVjUldGVzgzX01TSw?oc=5",
    "fuente": "BBVA",
@@ -1370,6 +1394,14 @@
    "fecha": "2026-12-13T21:29:32.000Z",
    "imagen": "",
    "tema": "mundo"
+  },
+  {
+   "titulo": "Mercaditos Campesinos acercan el campo a la ciudad",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWcyNUl5MkJsRERPd290WWJWZjNuTkxNR04xSHEyNk9TSmtkTGlyZGtxcm9FdUVrWEl3V3VUR1ZNVE51UlhzbXEzbXhxS1NiUHpVbm1kZ0RhQjF1Y3c3QXBvdXhVUnREMHBqYjhaRzdvN1c2WHQ4SEZiTWpHOEdYcWozNmluZ1FFalpJejRPd2dhTUEzUGlmeGtESXhHV3pa?oc=5",
+   "fuente": "El 19 Digital",
+   "fecha": "2026-12-13T20:08:06.000Z",
+   "imagen": "",
+   "tema": "campo"
   },
   {
    "titulo": "Verduras frescas o congeladas: qué factores definen su aporte nutricional en cada comida",
@@ -1408,38 +1440,6 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wYlNhU2Z5cExtZlh2NnJUUXVwTlBPMFFCZEIxNnI0a1QxWkI2M2pYY0dxZm83ZF9KV0hhLVhHdmoxTm9xdzVmbGRoZWJZY3owM2hQVDkxOVIxYU85eUZ5dGk1RWdjQVJFRGlWWFZKdWlPNjJzOUVHajV2VVRGT3PSAZMBQVVfeXFMT0tvSUxQYmpmM05PeUdTNFdhMHVxLUFLOV9pTGhUWVVVNjd3UUstRXktMWYyQUhYcGw5Unl6QlJ5V3hWQkk4S05ZSFoycXQwZjJGelFpaDYycWtORlZHZ3lpU1U0Sm83LTJNTEh4TkVHallqQmJMMG1IWEN2azczdnJlSjFBQUh1cmx4TGtpWnQ2ZUtR?oc=5",
    "fuente": "El Espectador",
    "fecha": "2026-12-13T16:10:11.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Inseguridad alimentaria y depresión: estudios en tres países muestran un círculo que se retroalimenta",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU21tR2thSnd4Uzk1YzhhcUNQY3pCUzBBNEpPbVl6a0VhTURIXzFOQjlTeVpLNy14SUlpY1Ffc2VMV2h2UElJbG9aUzNoV1UydkExU3BZYktSNklBTFRWb3g2RnJoamZ2NUFRSThqQ1A3NEduWFhDclNPVG1CUXIwaGhfYTZCU2lsVDBtcWdvOVBsTU5lUUZmQmR6dGM5ZkpnOVhWM0trblJWX3QzQTAzZg?oc=5",
-   "fuente": "IFM Noticias",
-   "fecha": "2026-12-13T13:00:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "¿Cómo afecta el Fenómeno El Niño al precio de los alimentos en Perú y por qué la inflación en Lima golpea más a los hogares vulnerables?",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOak9qSlhDUkJyOGtRNm5wOHpRTzZzSWpib01nM3JqenR5emR2QmZjQlNQc3Q4MlNKV1FyQXZZUWc0OWlRRUVEM0tlc2lZaEctVWNhZFlkbmtUcFRITE5fcGdvZFNNX3pxU3pZektQSFFXQmtWQ3Z4TjdoNEZxYkRKMFZqem1OQV9uTFhwNUhCWHQ0NDRyb3dmenJyT3o0ZEF0TEEwOGtqQm9PODdLRl9mWjktS0pUSzZWSmh2YXdQMUxMQml5VHF2dDFzMHlpdDdHN2FENjU2X0M5a3JaOVQ3MnYtRFdjXzRGaURqcVRudkd0Tnp5VjZaYzBIMGQwSW5fY1hfOW1B0gGgAkFVX3lxTE5FNVc3TUNHZjZQN1hGWFRvMURYRlozclpzbU5wTVJiT09pZDQ4YkdkWW1IRzJSRktyMy1pQjRlU19CamlKZVlYREprSVAtMnU0eG9ySi1WeUJLNl9mSnhybjN4dEh0RG1zS3pTeWRjSl9IdGNtQnZnY0Z2MzBLTzBpWTRlMW5YUFVNTW01VGhxQ19OQ0UtRDZnMWpNNUFMUWJLRzg2b1U3elZ6bTBUazdhX1dEYTQtczNVdVVsR3lWeVMwbVRYbEVaVWlEYU81aHc1dlZ3OUZkaUwzZkpJdnhRVjZQWG1mNVdWdDhEMjdwb3dnMHBXdGc2SkRxZWNaMV9aUk1fMFhDeU5RSzBSRTUydnh6VnBKSkMwYkhlc1R2MQ?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T12:15:00.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "Inseguridad alimentaria: actualidad, videos, informes y análisis",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IWG1hSUJqTEllVWxLRWJiTnBfTWpEVWY4bGc0alVZMVZ3WTNQdVNmQy1hMm1UeU1yYmVKR3JkN25mLUxfbm9mRnROUXU3MWFEX0RKbEVpX2hzRVhrQ0d1SDJlaWpqbHM?oc=5",
-   "fuente": "France 24",
-   "fecha": "2026-12-13T11:44:32.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Buenaventura concentra 30 de los 32 suicidios de jóvenes del Pacífico Medio: hambre, violencia y fronteras invisibles",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVnJaSndmSXNtVkF0dU1CeVJXWnRZYS1vR1g5U0FaYVVOT3pzRG1DbnhhTkd3bGZLZ0Q0Yk9JaUtYazR5M1h4eWNLZDRUbkR1OE8tbGR2ZGVXVzFhdS1pUGRVdlpwUkJrekdPb1dmcW1aNV8zTTd3Vnc3VmxfbjAzbktsWF9lYVlwUGhhZGhzdmpveG5RSWtrYkItaWQ4Z3ViRVgxeEowYk9DaDR0bVBEc3RtRWc5RXVMeE9ubGdISFdmZWt1aEtraUJPdGkwb2tEaDRwcg?oc=5",
-   "fuente": "CAMBIO Colombia",
-   "fecha": "2026-12-13T08:00:00.000Z",
    "imagen": "",
    "tema": "colombia"
   }
