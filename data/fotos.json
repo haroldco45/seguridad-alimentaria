@@ -1,254 +1,7 @@
 {
- "actualizado": "2026-12-17T15:39:30.657Z",
+ "actualizado": "2026-12-24T15:51:06.691Z",
  "secciones": {
   "hero": [
-   {
-    "titulo": "File:Ballard Farmers' Market - vegetables.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ballard_Farmers%27_Market_-_vegetables.jpg/1280px-Ballard_Farmers%27_Market_-_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ballard_Farmers%27_Market_-_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Ballard_Farmers%27_Market_-_vegetables.jpg",
-    "w": 2518,
-    "h": 1861,
-    "autor": "Joe Mabel",
-    "lic": "CC BY-SA 3.0"
-   },
-   {
-    "titulo": "File:Vegetables East Liberty Farmers Market.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Vegetables_East_Liberty_Farmers_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Vegetables_East_Liberty_Farmers_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetables_East_Liberty_Farmers_Market.jpg",
-    "w": 1024,
-    "h": 768,
-    "autor": "90.5 WESA",
-    "lic": "CC BY-SA 2.0"
-   },
-   {
-    "titulo": "File:Fruit and vegetable vendor at St. Jacobs Farmers Market, 2011 July 7.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Fruit_and_vegetable_vendor_at_St._Jacobs_Farmers_Market%2C_2011_July_7.jpg/1280px-Fruit_and_vegetable_vendor_at_St._Jacobs_Farmers_Market%2C_2011_July_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Fruit_and_vegetable_vendor_at_St._Jacobs_Farmers_Market%2C_2011_July_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_vendor_at_St._Jacobs_Farmers_Market,_2011_July_7.jpg",
-    "w": 4403,
-    "h": 3038,
-    "autor": "Allie_Caulfield from Germany",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:Fresh vegetables and fruits at the market.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Fresh_vegetables_and_fruits_at_the_market.jpg/1280px-Fresh_vegetables_and_fruits_at_the_market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Fresh_vegetables_and_fruits_at_the_market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Fresh_vegetables_and_fruits_at_the_market.jpg",
-    "w": 3319,
-    "h": 2464,
-    "autor": "FranHogan",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Ennis - Market Place - Farmers' Market - Vegetable Stand - geograph.org.uk - 3038450.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetable_Stand_-_geograph.org.uk_-_3038450.jpg/1280px-Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetable_Stand_-_geograph.org.uk_-_3038450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetable_Stand_-_geograph.org.uk_-_3038450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetable_Stand_-_geograph.org.uk_-_3038450.jpg",
-    "w": 2958,
-    "h": 1971,
-    "autor": "Joseph Mischyshyn",
-    "lic": "CC BY-SA 2.0"
-   },
-   {
-    "titulo": "File:Ennis - Market Place - Farmers' Market - Vegetables - geograph.org.uk - 3038462.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetables_-_geograph.org.uk_-_3038462.jpg/1280px-Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetables_-_geograph.org.uk_-_3038462.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetables_-_geograph.org.uk_-_3038462.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Ennis_-_Market_Place_-_Farmers%27_Market_-_Vegetables_-_geograph.org.uk_-_3038462.jpg",
-    "w": 2440,
-    "h": 1627,
-    "autor": "Joseph Mischyshyn",
-    "lic": "CC BY-SA 2.0"
-   },
-   {
-    "titulo": "File:Fruit and vegetable stall at Southside Farmers Market November 2025.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fruit_and_vegetable_stall_at_Southside_Farmers_Market_November_2025.jpg/1280px-Fruit_and_vegetable_stall_at_Southside_Farmers_Market_November_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/67/Fruit_and_vegetable_stall_at_Southside_Farmers_Market_November_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_stall_at_Southside_Farmers_Market_November_2025.jpg",
-    "w": 4032,
-    "h": 3024,
-    "autor": "Nick-D",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Potato harvest in Himachal Pradesh India 2011.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Potato_harvest_in_Himachal_Pradesh_India_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/7/70/Potato_harvest_in_Himachal_Pradesh_India_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Potato_harvest_in_Himachal_Pradesh_India_2011.jpg",
-    "w": 1280,
-    "h": 850,
-    "autor": "CIAT",
-    "lic": "CC BY-SA 2.0"
-   }
-  ],
-  "hogar": [
-   {
-    "titulo": "File:Red beans and rice.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Red_beans_and_rice.jpg/1280px-Red_beans_and_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Red_beans_and_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Red_beans_and_rice.jpg",
-    "w": 2766,
-    "h": 1844,
-    "autor": "Paul Goyette",
-    "lic": "CC BY-SA 2.0"
-   },
-   {
-    "titulo": "File:Red Beans and Rice.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Red_Beans_and_Rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Red_Beans_and_Rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Red_Beans_and_Rice.jpg",
-    "w": 1280,
-    "h": 960,
-    "autor": "Arnold Gatilao from Fremont, CA, USA",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:Red beans and rice (9452196444).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Red_beans_and_rice_%289452196444%29.jpg/1280px-Red_beans_and_rice_%289452196444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Red_beans_and_rice_%289452196444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Red_beans_and_rice_(9452196444).jpg",
-    "w": 4928,
-    "h": 3264,
-    "autor": "jeffreyw",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:DMACs Monday Red Beans and Rice New Orleans June 2018.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/DMACs_Monday_Red_Beans_and_Rice_New_Orleans_June_2018.jpg/1280px-DMACs_Monday_Red_Beans_and_Rice_New_Orleans_June_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/f/f4/DMACs_Monday_Red_Beans_and_Rice_New_Orleans_June_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:DMACs_Monday_Red_Beans_and_Rice_New_Orleans_June_2018.jpg",
-    "w": 5184,
-    "h": 3888,
-    "autor": "Infrogmation of New Orleans",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Mexican rice and beans rotated.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mexican_rice_and_beans_rotated.jpg/1280px-Mexican_rice_and_beans_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Mexican_rice_and_beans_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Mexican_rice_and_beans_rotated.jpg",
-    "w": 3456,
-    "h": 2304,
-    "autor": "Maryam S.",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:Taco platter with beans and rice.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Taco_platter_with_beans_and_rice.jpg/1280px-Taco_platter_with_beans_and_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/60/Taco_platter_with_beans_and_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Taco_platter_with_beans_and_rice.jpg",
-    "w": 3264,
-    "h": 2448,
-    "autor": "Davidgeonetta",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Rice and Beans.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Rice_and_Beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Rice_and_Beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg",
-    "w": 1000,
-    "h": 448,
-    "autor": "Lorena Galicia",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Fried shrimp sandwich with rice and beans.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Fried_shrimp_sandwich_with_rice_and_beans.jpg/1280px-Fried_shrimp_sandwich_with_rice_and_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fried_shrimp_sandwich_with_rice_and_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Fried_shrimp_sandwich_with_rice_and_beans.jpg",
-    "w": 2742,
-    "h": 2208,
-    "autor": "FranHogan",
-    "lic": "CC BY-SA 4.0"
-   }
-  ],
-  "huerta": [],
-  "campo": [
-   {
-    "titulo": "File:Plantain banana filled boat, Agriculture Rural life in India.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Plantain_banana_filled_boat%2C_Agriculture_Rural_life_in_India.jpg/1280px-Plantain_banana_filled_boat%2C_Agriculture_Rural_life_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Plantain_banana_filled_boat%2C_Agriculture_Rural_life_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Plantain_banana_filled_boat,_Agriculture_Rural_life_in_India.jpg",
-    "w": 2000,
-    "h": 1333,
-    "autor": "Jakub  Michankow",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:Champ de plantains à Mbô (Bandjoun).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Champ_de_plantains_%C3%A0_Mb%C3%B4_%28Bandjoun%29.jpg/1280px-Champ_de_plantains_%C3%A0_Mb%C3%B4_%28Bandjoun%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/67/Champ_de_plantains_%C3%A0_Mb%C3%B4_%28Bandjoun%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Champ_de_plantains_%C3%A0_Mb%C3%B4_(Bandjoun).jpg",
-    "w": 4000,
-    "h": 3000,
-    "autor": "Florettesokeng",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Roadside View with Plantain Plantation - Butterflies in Garden - Balgue - Ometepe Island - Nicaragua (31006201853).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Roadside_View_with_Plantain_Plantation_-_Butterflies_in_Garden_-_Balgue_-_Ometepe_Island_-_Nicaragua_%2831006201853%29.jpg/1280px-Roadside_View_with_Plantain_Plantation_-_Butterflies_in_Garden_-_Balgue_-_Ometepe_Island_-_Nicaragua_%2831006201853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Roadside_View_with_Plantain_Plantation_-_Butterflies_in_Garden_-_Balgue_-_Ometepe_Island_-_Nicaragua_%2831006201853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Roadside_View_with_Plantain_Plantation_-_Butterflies_in_Garden_-_Balgue_-_Ometepe_Island_-_Nicaragua_(31006201853).jpg",
-    "w": 3648,
-    "h": 2736,
-    "autor": "Adam Jones from Kelowna, BC, Canada",
-    "lic": "CC BY-SA 2.0"
-   },
-   {
-    "titulo": "File:Plantain plantation.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Plantain_plantation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Plantain_plantation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Plantain_plantation.jpg",
-    "w": 1280,
-    "h": 800,
-    "autor": "Bukky658",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Plantain plant 3.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Plantain_plant_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Plantain_plant_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Plantain_plant_3.jpg",
-    "w": 1008,
-    "h": 756,
-    "autor": "daSupremo",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Plantain plant 4.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Plantain_plant_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/9/93/Plantain_plant_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Plantain_plant_4.jpg",
-    "w": 1008,
-    "h": 756,
-    "autor": "daSupremo",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Plantains and beans garden.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Plantains_and_beans_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Plantains_and_beans_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Plantains_and_beans_garden.jpg",
-    "w": 1080,
-    "h": 810,
-    "autor": "Rachelboo2",
-    "lic": "CC0"
-   },
-   {
-    "titulo": "File:Plantain plantation in songhai Tai.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Plantain_plantation_in_songhai_Tai.jpg/1280px-Plantain_plantation_in_songhai_Tai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plantain_plantation_in_songhai_Tai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Plantain_plantation_in_songhai_Tai.jpg",
-    "w": 2560,
-    "h": 1152,
-    "autor": "Kobo Medlyn",
-    "lic": "CC BY 4.0"
-   }
-  ],
-  "mercado": [
    {
     "titulo": "File:Whitechapel Market vegetable stall.jpg",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Whitechapel_Market_vegetable_stall.jpg/1280px-Whitechapel_Market_vegetable_stall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -300,26 +53,6 @@
     "lic": "CC BY-SA 3.0"
    },
    {
-    "titulo": "File:Pieter aertsen, venditrice di verdura al mercato, 1567, 02.JPG",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Pieter_aertsen%2C_venditrice_di_verdura_al_mercato%2C_1567%2C_02.JPG/1280px-Pieter_aertsen%2C_venditrice_di_verdura_al_mercato%2C_1567%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Pieter_aertsen%2C_venditrice_di_verdura_al_mercato%2C_1567%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Pieter_aertsen,_venditrice_di_verdura_al_mercato,_1567,_02.JPG",
-    "w": 3456,
-    "h": 2188,
-    "autor": "Sailko",
-    "lic": "CC BY 3.0"
-   },
-   {
-    "titulo": "File:Pieter aertsen, venditrice di verdura al mercato, 1567, 03.JPG",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pieter_aertsen%2C_venditrice_di_verdura_al_mercato%2C_1567%2C_03.JPG/1280px-Pieter_aertsen%2C_venditrice_di_verdura_al_mercato%2C_1567%2C_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pieter_aertsen%2C_venditrice_di_verdura_al_mercato%2C_1567%2C_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Pieter_aertsen,_venditrice_di_verdura_al_mercato,_1567,_03.JPG",
-    "w": 3224,
-    "h": 2304,
-    "autor": "Sailko",
-    "lic": "CC BY 3.0"
-   },
-   {
     "titulo": "File:Vegetable stall (25825981594).jpg",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Vegetable_stall_%2825825981594%29.jpg/1280px-Vegetable_stall_%2825825981594%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "full": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vegetable_stall_%2825825981594%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -328,143 +61,360 @@
     "h": 1286,
     "autor": "juggadery",
     "lic": "CC BY-SA 2.0"
+   },
+   {
+    "titulo": "File:Woman sleeping in a market vegetable stall in Uganda.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Woman_sleeping_in_a_market_vegetable_stall_in_Uganda.jpg/1280px-Woman_sleeping_in_a_market_vegetable_stall_in_Uganda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/0/03/Woman_sleeping_in_a_market_vegetable_stall_in_Uganda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Woman_sleeping_in_a_market_vegetable_stall_in_Uganda.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "SharonDawn",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Vegetable stall on Hyde Market - geograph.org.uk - 4396634.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Vegetable_stall_on_Hyde_Market_-_geograph.org.uk_-_4396634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Vegetable_stall_on_Hyde_Market_-_geograph.org.uk_-_4396634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_stall_on_Hyde_Market_-_geograph.org.uk_-_4396634.jpg",
+    "w": 1000,
+    "h": 750,
+    "autor": "Gerald England",
+    "lic": "CC BY-SA 2.0"
    }
   ],
-  "programas": [
+  "hogar": [
    {
-    "titulo": "File:Community Center Arabi LA Hot Lunch.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Community_Center_Arabi_LA_Hot_Lunch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/4/47/Community_Center_Arabi_LA_Hot_Lunch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Community_Center_Arabi_LA_Hot_Lunch.jpg",
-    "w": 1280,
-    "h": 849,
-    "autor": "Billy Brown",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:Taos County, New Mexico. The hot lunch, school at Penasco. Children pay about 1 cent daily for thi . . . - NARA - 521840.tif",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.tif/lossy-page1-1280px-Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Taos_County,_New_Mexico._The_hot_lunch,_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.tif",
-    "w": 3000,
-    "h": 2412,
-    "autor": "Irving Rusinow",
-    "lic": "Public domain"
-   },
-   {
-    "titulo": "File:Taos County, New Mexico. The hot lunch, school at Penasco. Children pay about 1 cent daily for thi . . . - NARA - 521841.tif",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.tif/lossy-page1-1280px-Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Taos_County,_New_Mexico._The_hot_lunch,_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.tif",
-    "w": 3000,
-    "h": 2459,
-    "autor": "Irving Rusinow",
-    "lic": "Public domain"
-   },
-   {
-    "titulo": "File:Taos County, New Mexico. The hot lunch, school at Penasco. Children pay about 1 cent daily for thi . . . - NARA - 521840.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.jpg/1280px-Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Taos_County,_New_Mexico._The_hot_lunch,_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521840.jpg",
-    "w": 3000,
-    "h": 2412,
-    "autor": "Irving Rusinow",
-    "lic": "Public domain"
-   },
-   {
-    "titulo": "File:Taos County, New Mexico. The hot lunch, school at Penasco. Children pay about 1 cent daily for thi . . . - NARA - 521841.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.jpg/1280px-Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/4/47/Taos_County%2C_New_Mexico._The_hot_lunch%2C_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Taos_County,_New_Mexico._The_hot_lunch,_school_at_Penasco._Children_pay_about_1_cent_daily_for_thi_._._._-_NARA_-_521841.jpg",
-    "w": 3000,
-    "h": 2459,
-    "autor": "Irving Rusinow",
-    "lic": "Public domain"
-   },
-   {
-    "titulo": "File:Children at a rural school provided with lunch Uttar Pradesh India.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Children_at_a_rural_school_provided_with_lunch_Uttar_Pradesh_India.jpg/1280px-Children_at_a_rural_school_provided_with_lunch_Uttar_Pradesh_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Children_at_a_rural_school_provided_with_lunch_Uttar_Pradesh_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Children_at_a_rural_school_provided_with_lunch_Uttar_Pradesh_India.jpg",
-    "w": 1600,
-    "h": 1200,
-    "autor": "Ajay Tallam from Milpitas, USA",
+    "titulo": "File:Red beans and rice.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Red_beans_and_rice.jpg/1280px-Red_beans_and_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Red_beans_and_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_beans_and_rice.jpg",
+    "w": 2766,
+    "h": 1844,
+    "autor": "Paul Goyette",
     "lic": "CC BY-SA 2.0"
    },
    {
-    "titulo": "File:The Children being served the food under the Mid-day Meal Scheme at a primary school, Wokha district in Nagaland.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_Children_being_served_the_food_under_the_Mid-day_Meal_Scheme_at_a_primary_school%2C_Wokha_district_in_Nagaland.jpg/1280px-The_Children_being_served_the_food_under_the_Mid-day_Meal_Scheme_at_a_primary_school%2C_Wokha_district_in_Nagaland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_Children_being_served_the_food_under_the_Mid-day_Meal_Scheme_at_a_primary_school%2C_Wokha_district_in_Nagaland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Children_being_served_the_food_under_the_Mid-day_Meal_Scheme_at_a_primary_school,_Wokha_district_in_Nagaland.jpg",
-    "w": 2100,
-    "h": 1406,
-    "autor": "Ministry of Information and Broadcasting",
-    "lic": "GODL-India"
+    "titulo": "File:Rice and Beans, Stew Chicken and Potato Salad - Belize.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Rice_and_Beans%2C_Stew_Chicken_and_Potato_Salad_-_Belize.jpg/1280px-Rice_and_Beans%2C_Stew_Chicken_and_Potato_Salad_-_Belize.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Rice_and_Beans%2C_Stew_Chicken_and_Potato_Salad_-_Belize.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_and_Beans,_Stew_Chicken_and_Potato_Salad_-_Belize.jpg",
+    "w": 1824,
+    "h": 1368,
+    "autor": "satanoid from Austin, TX, USA",
+    "lic": "CC BY 2.0"
    },
    {
-    "titulo": "File:Elementary School in Boquete Panama 17.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Elementary_School_in_Boquete_Panama_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/5/53/Elementary_School_in_Boquete_Panama_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Elementary_School_in_Boquete_Panama_17.jpg",
-    "w": 1200,
-    "h": 800,
+    "titulo": "File:Red beans and rice (9452196444).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Red_beans_and_rice_%289452196444%29.jpg/1280px-Red_beans_and_rice_%289452196444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Red_beans_and_rice_%289452196444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_beans_and_rice_(9452196444).jpg",
+    "w": 4928,
+    "h": 3264,
+    "autor": "jeffreyw",
+    "lic": "CC BY 2.0"
+   },
+   {
+    "titulo": "File:Rice and beans.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rice_and_beans.jpg/1280px-Rice_and_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/5/55/Rice_and_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_and_beans.jpg",
+    "w": 6000,
+    "h": 4000,
+    "autor": "Mohammad Ali Huzam",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Rice, beans and vegetables in Brazil.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rice%2C_beans_and_vegetables_in_Brazil.jpg/1280px-Rice%2C_beans_and_vegetables_in_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Rice%2C_beans_and_vegetables_in_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice,_beans_and_vegetables_in_Brazil.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "Photograph by Mike Peel (www.mikepeel.net).",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Mexican rice and beans rotated.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mexican_rice_and_beans_rotated.jpg/1280px-Mexican_rice_and_beans_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Mexican_rice_and_beans_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Mexican_rice_and_beans_rotated.jpg",
+    "w": 3456,
+    "h": 2304,
+    "autor": "Maryam S.",
+    "lic": "CC BY 2.0"
+   },
+   {
+    "titulo": "File:Rice and Beans.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Rice_and_Beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Rice_and_Beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg",
+    "w": 1000,
+    "h": 448,
+    "autor": "Lorena Galicia",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Fried shrimp sandwich with rice and beans.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Fried_shrimp_sandwich_with_rice_and_beans.jpg/1280px-Fried_shrimp_sandwich_with_rice_and_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fried_shrimp_sandwich_with_rice_and_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried_shrimp_sandwich_with_rice_and_beans.jpg",
+    "w": 2742,
+    "h": 2208,
     "autor": "FranHogan",
     "lic": "CC BY-SA 4.0"
    }
   ],
-  "mundo": []
+  "huerta": [
+   {
+    "titulo": "File:Raised Bed Pallet Garden.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Raised_Bed_Pallet_Garden.JPG/1280px-Raised_Bed_Pallet_Garden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/2/28/Raised_Bed_Pallet_Garden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Raised_Bed_Pallet_Garden.JPG",
+    "w": 3072,
+    "h": 2304,
+    "autor": "Ellin Beltz",
+    "lic": "Public domain"
+   },
+   {
+    "titulo": "File:Altmannsdorfer Straße 164-185 - raised garden bed.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Altmannsdorfer_Stra%C3%9Fe_164-185_-_raised_garden_bed.jpg/1280px-Altmannsdorfer_Stra%C3%9Fe_164-185_-_raised_garden_bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/9/94/Altmannsdorfer_Stra%C3%9Fe_164-185_-_raised_garden_bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Altmannsdorfer_Stra%C3%9Fe_164-185_-_raised_garden_bed.jpg",
+    "w": 4104,
+    "h": 3009,
+    "autor": "Herzi Pinki",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Raised bed - Flickr - peganum (1).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Raised_bed_-_Flickr_-_peganum_%281%29.jpg/1280px-Raised_bed_-_Flickr_-_peganum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/7/79/Raised_bed_-_Flickr_-_peganum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Raised_bed_-_Flickr_-_peganum_(1).jpg",
+    "w": 3264,
+    "h": 2448,
+    "autor": "peganum from Small Dole, England",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "titulo": "File:Sunny raised bed - Flickr - peganum.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sunny_raised_bed_-_Flickr_-_peganum.jpg/1280px-Sunny_raised_bed_-_Flickr_-_peganum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sunny_raised_bed_-_Flickr_-_peganum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunny_raised_bed_-_Flickr_-_peganum.jpg",
+    "w": 3264,
+    "h": 2448,
+    "autor": "peganum from Small Dole, England",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "titulo": "File:Sunny raised bed - Flickr - peganum (1).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sunny_raised_bed_-_Flickr_-_peganum_%281%29.jpg/1280px-Sunny_raised_bed_-_Flickr_-_peganum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sunny_raised_bed_-_Flickr_-_peganum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunny_raised_bed_-_Flickr_-_peganum_(1).jpg",
+    "w": 3264,
+    "h": 2448,
+    "autor": "peganum from Small Dole, England",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "titulo": "File:Lower raised bed - Flickr - peganum.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Lower_raised_bed_-_Flickr_-_peganum.jpg/1280px-Lower_raised_bed_-_Flickr_-_peganum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/3/37/Lower_raised_bed_-_Flickr_-_peganum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Lower_raised_bed_-_Flickr_-_peganum.jpg",
+    "w": 3264,
+    "h": 2448,
+    "autor": "peganum from Small Dole, England",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "titulo": "File:Adonis vernalis in the sunny raised bed. - Flickr - peganum.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Adonis_vernalis_in_the_sunny_raised_bed._-_Flickr_-_peganum.jpg/1280px-Adonis_vernalis_in_the_sunny_raised_bed._-_Flickr_-_peganum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Adonis_vernalis_in_the_sunny_raised_bed._-_Flickr_-_peganum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Adonis_vernalis_in_the_sunny_raised_bed._-_Flickr_-_peganum.jpg",
+    "w": 4000,
+    "h": 3000,
+    "autor": "peganum from Small Dole, England",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "titulo": "File:Raised bed (30827889726).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Raised_bed_%2830827889726%29.jpg/1280px-Raised_bed_%2830827889726%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/6/60/Raised_bed_%2830827889726%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Raised_bed_(30827889726).jpg",
+    "w": 1500,
+    "h": 1125,
+    "autor": "Oregon State University",
+    "lic": "CC BY-SA 2.0"
+   }
+  ],
+  "campo": [
+   {
+    "titulo": "File:A Farmer Harvesting Cassava Root.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/A_Farmer_Harvesting_Cassava_Root.jpg/1280px-A_Farmer_Harvesting_Cassava_Root.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/8/81/A_Farmer_Harvesting_Cassava_Root.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Farmer_Harvesting_Cassava_Root.jpg",
+    "w": 5760,
+    "h": 3840,
+    "autor": "OnyekeEjike",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Harvesting cassava locally 02.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Harvesting_cassava_locally_02.jpg/1280px-Harvesting_cassava_locally_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Harvesting_cassava_locally_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Harvesting_cassava_locally_02.jpg",
+    "w": 3840,
+    "h": 2160,
+    "autor": "Denis kasozi",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Harvesting cassava locally 01.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Harvesting_cassava_locally_01.jpg/1280px-Harvesting_cassava_locally_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/1/14/Harvesting_cassava_locally_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Harvesting_cassava_locally_01.jpg",
+    "w": 3840,
+    "h": 2160,
+    "autor": "Denis kasozi",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Harvesting cassava locally 03.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Harvesting_cassava_locally_03.jpg/1280px-Harvesting_cassava_locally_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/6/63/Harvesting_cassava_locally_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Harvesting_cassava_locally_03.jpg",
+    "w": 3840,
+    "h": 2160,
+    "autor": "Denis kasozi",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Harvesting cassava locally 05.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Harvesting_cassava_locally_05.jpg/1280px-Harvesting_cassava_locally_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Harvesting_cassava_locally_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Harvesting_cassava_locally_05.jpg",
+    "w": 3840,
+    "h": 2160,
+    "autor": "Denis kasozi",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Harvesting cassava locally 04.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Harvesting_cassava_locally_04.jpg/1280px-Harvesting_cassava_locally_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Harvesting_cassava_locally_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Harvesting_cassava_locally_04.jpg",
+    "w": 3840,
+    "h": 2160,
+    "autor": "Denis kasozi",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Harvesting cassava locally 06.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Harvesting_cassava_locally_06.jpg/1280px-Harvesting_cassava_locally_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/8/85/Harvesting_cassava_locally_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Harvesting_cassava_locally_06.jpg",
+    "w": 3840,
+    "h": 2160,
+    "autor": "Denis kasozi",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Harvesting cassava locally 08.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Harvesting_cassava_locally_08.jpg/1280px-Harvesting_cassava_locally_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/1/15/Harvesting_cassava_locally_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Harvesting_cassava_locally_08.jpg",
+    "w": 3840,
+    "h": 2160,
+    "autor": "Denis kasozi",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "mercado": [],
+  "programas": [],
+  "mundo": [
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.03.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Food_and_Agriculture_Organization_%28FAO%29_in_2020.03.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Food_and_Agriculture_Organization_%28FAO%29_in_2020.03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.03.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.01.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Food_and_Agriculture_Organization_%28FAO%29_in_2020.01.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/6/62/Food_and_Agriculture_Organization_%28FAO%29_in_2020.01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.01.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.02.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Food_and_Agriculture_Organization_%28FAO%29_in_2020.02.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Food_and_Agriculture_Organization_%28FAO%29_in_2020.02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.02.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.06.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Food_and_Agriculture_Organization_%28FAO%29_in_2020.06.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Food_and_Agriculture_Organization_%28FAO%29_in_2020.06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.06.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.04.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Food_and_Agriculture_Organization_%28FAO%29_in_2020.04.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Food_and_Agriculture_Organization_%28FAO%29_in_2020.04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.04.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.05.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Food_and_Agriculture_Organization_%28FAO%29_in_2020.05.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Food_and_Agriculture_Organization_%28FAO%29_in_2020.05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.05.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.09.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Food_and_Agriculture_Organization_%28FAO%29_in_2020.09.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Food_and_Agriculture_Organization_%28FAO%29_in_2020.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.09.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "titulo": "File:Food and Agriculture Organization (FAO) in 2020.07.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Food_and_Agriculture_Organization_%28FAO%29_in_2020.07.jpg/1280px-Food_and_Agriculture_Organization_%28FAO%29_in_2020.07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/1/14/Food_and_Agriculture_Organization_%28FAO%29_in_2020.07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_(FAO)_in_2020.07.jpg",
+    "w": 4032,
+    "h": 3024,
+    "autor": "CAPTAIN RAJU",
+    "lic": "CC BY-SA 4.0"
+   }
+  ]
  },
  "videos": [
-  {
-   "titulo": "File:Aidan McGhie's kitchen garden impact project 1 sept.ogv",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Aidan_McGhie%27s_kitchen_garden_impact_project_1_sept.ogv/500px-Aidan_McGhie%27s_kitchen_garden_impact_project_1_sept.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/5/52/Aidan_McGhie%27s_kitchen_garden_impact_project_1_sept.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Aidan_McGhie%27s_kitchen_garden_impact_project_1_sept.ogv",
-   "w": 720,
-   "h": 576,
-   "autor": "MaryvanRossen",
-   "lic": "CC BY 3.0"
-  },
-  {
-   "titulo": "File:20160405 FLOTUS Planting White House Kitchen Garden HD.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/20160405_FLOTUS_Planting_White_House_Kitchen_Garden_HD.webm/1280px-20160405_FLOTUS_Planting_White_House_Kitchen_Garden_HD.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/2/2d/20160405_FLOTUS_Planting_White_House_Kitchen_Garden_HD.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20160405_FLOTUS_Planting_White_House_Kitchen_Garden_HD.webm",
-   "w": 1280,
-   "h": 720,
-   "autor": "The White House",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20161006 FLOTUS Kitchen Garden Fall Harvest HD.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/20161006_FLOTUS_Kitchen_Garden_Fall_Harvest_HD.webm/1280px-20161006_FLOTUS_Kitchen_Garden_Fall_Harvest_HD.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/e/e3/20161006_FLOTUS_Kitchen_Garden_Fall_Harvest_HD.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20161006_FLOTUS_Kitchen_Garden_Fall_Harvest_HD.webm",
-   "w": 1280,
-   "h": 720,
-   "autor": "The White House",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:White House Kitchen Garden Fall 2016 Harvest.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/White_House_Kitchen_Garden_Fall_2016_Harvest.webm/1280px-White_House_Kitchen_Garden_Fall_2016_Harvest.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/5/58/White_House_Kitchen_Garden_Fall_2016_Harvest.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:White_House_Kitchen_Garden_Fall_2016_Harvest.webm",
-   "w": 1280,
-   "h": 720,
-   "autor": "The White House",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:First Lady Michelle Obama Plants the White House Kitchen Garden.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/First_Lady_Michelle_Obama_Plants_the_White_House_Kitchen_Garden.webm/1280px-First_Lady_Michelle_Obama_Plants_the_White_House_Kitchen_Garden.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/0/00/First_Lady_Michelle_Obama_Plants_the_White_House_Kitchen_Garden.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:First_Lady_Michelle_Obama_Plants_the_White_House_Kitchen_Garden.webm",
-   "w": 1280,
-   "h": 720,
-   "autor": "The White House",
-   "lic": "Public domain"
-  },
   {
    "titulo": "File:Green nutritious vegetables.webm",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Green_nutritious_vegetables.webm/1280px-Green_nutritious_vegetables.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
@@ -474,46 +424,6 @@
    "h": 1080,
    "autor": "Rudo sekai",
    "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:White House Kitchen Garden, March 2025 (2160p 24fps VP9 LQ-128kbit AAC).webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/White_House_Kitchen_Garden%2C_March_2025_%282160p_24fps_VP9_LQ-128kbit_AAC%29.webm/1280px-White_House_Kitchen_Garden%2C_March_2025_%282160p_24fps_VP9_LQ-128kbit_AAC%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/e/e6/White_House_Kitchen_Garden%2C_March_2025_%282160p_24fps_VP9_LQ-128kbit_AAC%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:White_House_Kitchen_Garden,_March_2025_(2160p_24fps_VP9_LQ-128kbit_AAC).webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "The White House",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:White House Kitchen Garden, March 2025.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/White_House_Kitchen_Garden%2C_March_2025.webm/1280px-White_House_Kitchen_Garden%2C_March_2025.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/f/fb/White_House_Kitchen_Garden%2C_March_2025.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:White_House_Kitchen_Garden,_March_2025.webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "The White House",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:Aptekarsky garden, Moscow 02.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aptekarsky_garden%2C_Moscow_02.webm/1280px-Aptekarsky_garden%2C_Moscow_02.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aptekarsky_garden%2C_Moscow_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Aptekarsky_garden,_Moscow_02.webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "MBH",
-   "lic": "CC BY 4.0"
-  },
-  {
-   "titulo": "File:Aptekarsky garden, Moscow 01.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Aptekarsky_garden%2C_Moscow_01.webm/1280px-Aptekarsky_garden%2C_Moscow_01.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Aptekarsky_garden%2C_Moscow_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Aptekarsky_garden,_Moscow_01.webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "MBH",
-   "lic": "CC BY 4.0"
   },
   {
    "titulo": "File:20140530-AMS-LSC-9001 - Peoples Garden - Rain Barrel.webm",
@@ -536,34 +446,24 @@
    "lic": "Public domain"
   },
   {
-   "titulo": "File:Copped Hall Kitchen Garden borders walk around May Open Day 2026.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Copped_Hall_Kitchen_Garden_borders_walk_around_May_Open_Day_2026.webm/1280px-Copped_Hall_Kitchen_Garden_borders_walk_around_May_Open_Day_2026.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Copped_Hall_Kitchen_Garden_borders_walk_around_May_Open_Day_2026.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_Kitchen_Garden_borders_walk_around_May_Open_Day_2026.webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "Acabashi",
-   "lic": "CC BY-SA 4.0"
+   "titulo": "File:20160708-AMS-LSC-9000-Farmers Market-Food Demo-Raspberry Salsa.webm",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/20160708-AMS-LSC-9000-Farmers_Market-Food_Demo-Raspberry_Salsa.webm/1280px-20160708-AMS-LSC-9000-Farmers_Market-Food_Demo-Raspberry_Salsa.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/8/8c/20160708-AMS-LSC-9000-Farmers_Market-Food_Demo-Raspberry_Salsa.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:20160708-AMS-LSC-9000-Farmers_Market-Food_Demo-Raspberry_Salsa.webm",
+   "w": 1920,
+   "h": 1080,
+   "autor": "USDAgov",
+   "lic": "Public domain"
   },
   {
-   "titulo": "File:Copped Hall Kitchen Garden to House with Harlow Brass Band and Georgian Gentry at May Open Day 2026.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Copped_Hall_Kitchen_Garden_to_House_with_Harlow_Brass_Band_and_Georgian_Gentry_at_May_Open_Day_2026.webm/1280px-Copped_Hall_Kitchen_Garden_to_House_with_Harlow_Brass_Band_and_Georgian_Gentry_at_May_Open_Day_2026.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/0/07/Copped_Hall_Kitchen_Garden_to_House_with_Harlow_Brass_Band_and_Georgian_Gentry_at_May_Open_Day_2026.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_Kitchen_Garden_to_House_with_Harlow_Brass_Band_and_Georgian_Gentry_at_May_Open_Day_2026.webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "Acabashi",
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:House to Kitchen Garden at Copped Hall 31 May Open Day 2026.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/House_to_Kitchen_Garden_at_Copped_Hall_31_May_Open_Day_2026.webm/1280px-House_to_Kitchen_Garden_at_Copped_Hall_31_May_Open_Day_2026.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/f/f8/House_to_Kitchen_Garden_at_Copped_Hall_31_May_Open_Day_2026.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:House_to_Kitchen_Garden_at_Copped_Hall_31_May_Open_Day_2026.webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "Acabashi",
-   "lic": "CC BY-SA 4.0"
+   "titulo": "File:20160722-AMS-LSC-9000 (Farmers Market-Food Demo-Spanish Tomato Salad).webm",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/20160722-AMS-LSC-9000_%28Farmers_Market-Food_Demo-Spanish_Tomato_Salad%29.webm/1280px-20160722-AMS-LSC-9000_%28Farmers_Market-Food_Demo-Spanish_Tomato_Salad%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "full": "https://upload.wikimedia.org/wikipedia/commons/4/40/20160722-AMS-LSC-9000_%28Farmers_Market-Food_Demo-Spanish_Tomato_Salad%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:20160722-AMS-LSC-9000_(Farmers_Market-Food_Demo-Spanish_Tomato_Salad).webm",
+   "w": 1920,
+   "h": 1080,
+   "autor": "USDAgov",
+   "lic": "Public domain"
   }
  ]
 }
