@@ -1,8 +1,48 @@
 {
- "actualizado": "2026-12-24T01:42:45.328Z",
+ "actualizado": "2026-12-24T08:24:35.650Z",
  "zona_horaria": "America/Bogota",
  "total": 180,
  "items": [
+  {
+   "titulo": "Observatorio de precios de alimentos: consulta cuánto cuesta hoy la canasta básica en Lima",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTndEcGFWUDNpbWh2SXNRb2ZRY3lNVFg1RVp1R2phUnFzUms0TWc1ZTB5bmktMUh2NDVtRzI4OGR2RlZYZko5eFNOd1diT2swZW9aYmFiemFYajE0ajBrQ29DUW55LUkwdlNoRDFxbU1VeVgyeHBZcWktRzkxRFdyS0JranFfMW1SNVplelJBVlBkWXB6bmRLZHhXRkhvVHRjZDM2VGNmUW5LTXNGX2xNODVPaVVYZmVvSmpFd1lrWGlxY3dPU21Kc2RCTktialU?oc=5",
+   "fuente": "El Comercio Perú",
+   "fecha": "2026-12-24T06:54:21.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "Pese a las advertencias, el PAE en Neiva fue adjudicado con un certificado que sería falso",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSlJidDJOeVhRaHZFaGU1bkpMc1pRR3hhOGo1dVFGZTFCVXBNS1k3NzVzekNNS0FXRzkyMUl4SFl1bmc0ZGtKak93Z0xXTFlnMlJhYW12V3pBMFUwTWcwVzdSN0dVbmZkZ1hYcFh0WnBOSE9OeHc3MElWZ2F5azRIQkNjUlhzT0pQT1d3NzZXbHVDOG9yUHhKQlRaaGEtX3hLWjBPQ0tROWhJQXRzYzJyVm1BVUtPVUJLX2c?oc=5",
+   "fuente": "La Nación.com.co",
+   "fecha": "2026-12-24T06:51:00.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "PAE de Neiva: operador adjudicado enfrenta alerta por presunta falsedad documental",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ycFpqLUNJSXBIcllVcFNqZG50SVQwOGRpLWhMWnI0Y1R6elk0SUdRT3lJWlRLS0hFaDlWQjduUnd3Y3N2cWlTRGRhVHpmTHhqWjNQYXg5NEctM2Fra3NRQjVoSHNDMW5IMUh0T2I5VUVIa05V?oc=5",
+   "fuente": "Diario del Huila",
+   "fecha": "2026-12-24T06:27:31.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "La crisis del Mapocho y el desafío de descentralizar la producción de alimentos en Chile",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa2VqdUZfNkNQeTBRTHJ3aVoyaUxJWVl3eG1jVkJpS3JNR2NXRjBxZ0lRTVdsb2twZTRPTGRUNlBpVmJiMF9taTc0Q3ZpdW5DNFkyemdURjA2R21RdXBZRGI2dFN5blZnVWhudmZMNFcwaTJKY01ENXhGbVN2Q0tmam9Dc2VGcDlrRmZlSDA2Mld4blRyQVRfeGlnbWNabjJueTJDZ1gwbjE4Y3dJMm5EQmdSNEVjZU50T3RMdDRyT2VmdWdoRHQ3Q2VNTFl2aHpZdDdrbU9qRlpkeVlaRk1YSTJ1bGItc0lS?oc=5",
+   "fuente": "El Mostrador",
+   "fecha": "2026-12-24T04:05:32.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
+  {
+   "titulo": "Midis: PAE inicia entrega de alimentos para familias de escolares afectados por El Niño",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTN6VGJvQ0I0M0lpazFwSjJUQTVTekZZVHoyVUFUSklRUUtldkExblg0MTVzUjF4Qk56NTRnSVFyZksxSXJoUWRHNEV0bEF5bnhlU19Sa0hjU3RNaG1nNlZmb2ttT093RVZ5VG9tUjFRenNRV2JPRmJkQ3VsNjA5djMyS2lLYzUyZlR2VDE4SlptS0doMTRNYlFTOFdmUmc0ajJzYmljamFIcTJDLTF5NzVfMmpVNXhiZ0FFR0hZNkptdw?oc=5",
+   "fuente": "tvperu.gob.pe",
+   "fecha": "2026-12-24T01:17:00.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
   {
    "titulo": "Ajustan compromisos de puntos de abastecimiento solidario",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUENPRVJLcXBEZFVKSm94RFk1cG1JczNjWnh4NU1EeXpMY3RaX0oxa3kzSVRSeC1HN1M5Y2RSN05QaTUyQ3BQSzl4TlVjVDVBb0I4ekRoc3BtYk5mcWlkLW1YZUNnVEpLTjJ3aHdTaVBKTTNpd3NSSXVfaWNlUHg2ekE2cTNteXUtNkI0?oc=5",
@@ -36,14 +76,6 @@
    "tema": "colombia"
   },
   {
-   "titulo": "Observatorio de precios de alimentos: consulta cuánto cuesta hoy la canasta básica en Lima",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTndEcGFWUDNpbWh2SXNRb2ZRY3lNVFg1RVp1R2phUnFzUms0TWc1ZTB5bmktMUh2NDVtRzI4OGR2RlZYZko5eFNOd1diT2swZW9aYmFiemFYajE0ajBrQ29DUW55LUkwdlNoRDFxbU1VeVgyeHBZcWktRzkxRFdyS0JranFfMW1SNVplelJBVlBkWXB6bmRLZHhXRkhvVHRjZDM2VGNmUW5LTXNGX2xNODVPaVVYZmVvSmpFd1lrWGlxY3dPU21Kc2RCTktialU?oc=5",
-   "fuente": "El Comercio Perú",
-   "fecha": "2026-12-23T21:54:21.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
    "titulo": "Precio de los alimentos en Colombia y alza de la papa",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XOWNqT2tvNVlrMnJMdUxRbndtNmtYQTZHMkt3bFdUSF9rajNZQUpKQlBueDJLV0RhT3lrdGRIMldDZHRuaEZNb2hMem1aanB4ZHVWT2lSRlpZNjBoVFhXLWxfalk0MXRWMkVVXzVMZzhpWkVqdlBGMXBiRQ?oc=5",
    "fuente": "Estrella Digital Colombia",
@@ -52,10 +84,26 @@
    "tema": "campo"
   },
   {
+   "titulo": "Brasil: la inflación adelantada cierra 2026 en 5,08%, con los alimentos al frente",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX1h6MGVsVEs0Ri05UmZYQzIyYnowNUhwXzAyZjlnNFVhejFYVmQ5NHpMSTF4eGJVSDhBWmlKdFhoTHVNQ1FmQlJ3V2U0elVaWlZNM3gtZzU4cDJXUHhkdzluZkdYMlZKVGRER1NQbWJqaFJYZjliUUVISzZ2MGVSMXhjQWlWdWw1U0hvbE5sVnFWV2xFQmlMbUhtSHE?oc=5",
+   "fuente": "www.razonysaber.com",
+   "fecha": "2026-12-23T21:39:27.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
+  {
    "titulo": "Gobierno revela cambios para el PAE y anuncia inversión millonaria",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTXpqOG1XSC0yZ1AtZmkyYzJKeUxPbzNCVHZZd0FsYUI0QUZ5MGs0S0Ita1RTS2sxWnFsZGoyN09qTGRjTHZMbEU4YXlPYWJocUdwSUNVb1pnaVJiQ1R6NkZlX2pEblpZSEE0SHB5ZXFHUzBNclhEOXlVV1dUdFFNd083NXh4RlFGZmxUeWxXLXQ3ZGh1bHlWeXY2cDFieWNHZ2VzMGFSXy13SWQ4UmFsTDhscmdIQjZJemc?oc=5",
    "fuente": "Eluniversal.com.co",
    "fecha": "2026-12-23T20:36:00.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "Presupuesto educativo 2027 destina menos del 1 % a la compra de alimentos del PAE",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNkVCRE02MU9XX005NjktX3VQMlhnZV85NjNpYlFWX09ZM1hzZVZKMEN6eVJpV2xwLUNLVm12bTdUa2dLS3RVd01rSnlkTlZObDFoUGJ3bG5rc1FHazhmdWhoTGdSUzBnb3hkN1lVM2NsVUZuMnhQRl8xOWRNSlpUbGFzakdVZ0R6RWhGbWt2VXRJRVJqQjFfcjFyVjdTbnM2Z2UwY0Y5RVA3Sm1aRUE5eWExRlNUb1lV?oc=5",
+   "fuente": "El Regional del Zulia",
+   "fecha": "2026-12-23T20:35:16.000Z",
    "imagen": "",
    "tema": "programas"
   },
@@ -256,6 +304,14 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzYyd21WblpZbkI5Z2NhRVZTZTBKYXNBdndrd2hVMHdJWG4wckI3Mzdsa3EtUTVsaEJPaHNXdWFqVVpSNGVXYnhnVmZwN1FFdFFtcXRiazV0MkxJV2RkX2thMDZpSXRnMFoxdVB1cFByUEFac0NmdUJ6VDNzV01hTTNSaGxmcTItM3oyTmxwM0k3R2lvX3AySVMwenpqODh5Rkg4amh5bTB5bkHSAbABQVVfeXFMUFpNQTN1LXU2S1hwSlNPcWlvdk1kUWEzNVRRWmVQSFBST25rSVJoTTU5TkE5bi02NVRwemxsUHgwSjhPUzVPSXVXeHJCTTBiVjc2b0xJYVVwSFJEeDBPQzRvcTBwM3liR1BLcHB1ZXR6eXEzM1BFcFZmTW84V0JMVzBDYmt0dWNHREtzS25LaW9CSzJaTXhXbjBsVlZqRHl4QTJzZkxLcDNHa0hKb0F4T3Y?oc=5",
    "fuente": "El Colombiano",
    "fecha": "2026-12-22T20:23:01.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Cómo disfrutar los platillos de diciembre sin descuidar la salud: 5 consejos de nutrición",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVdRaVg0OG41TkVPVHdQOG1rMGdvVHdNZ2ljMkZITmNRQWtCUG1mTzZXYlU3dWgtbmRfb0JpVTJiWHIxaW9NM2Y5Z2tYTXhsbHFLeGVTQ250ZGhJaWhHNWtwREwzQ1ZiNmxuQ2V5cXlqX1Z6bk9SZ0h0UzlpTzgzV2hVWHhQc3RZbUUzc2xaTVNFZlRiZEh6UTNSbmROVDY5SEEwRGsyOVZUS1dwZ0hRWE85dkJUUQ?oc=5",
+   "fuente": "Distrito Regio",
+   "fecha": "2026-12-22T20:07:53.000Z",
    "imagen": "",
    "tema": "colombia"
   },
@@ -692,6 +748,14 @@
    "tema": "colombia"
   },
   {
+   "titulo": "Cinco errores que ponen en riesgo los alimentos en las fiestas y cómo evitarlos",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQakpNVWVaR1dEVDZlclNWMFZqTjNFWW5NTWVjUzlvbVZnck9JTXFXMzl5OFN2V2NjQlVmV2RLc1VSN2dkRWcyeVJrYWhITi1TZzhNZFpsSE1JSkhMVFByQlRrQjFOVmR0UFl0dVhOQW1pTTA1UHhlallFRW5IaV9RNUoybTZFaE5jZmFBSWpCVUxSenpBd0tB?oc=5",
+   "fuente": "Revista La Barra",
+   "fecha": "2026-12-21T14:00:00.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
    "titulo": "El Niño amenaza las cosechas y la economía de América Latina: la FAO pide anticipar medidas para 2027",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeXdfTTZzWmIzMVZtdmlTRW1vS2tmQTc0TkRJRzMxVVhPQXRzbXF3WGlSZXlKREZ0T0d1WF9sM3RLVGR2QmtJd1lkOW9qbG5kSjZyb2dxUDFMaDl3ZUUxUzFGY0FtbjFoOXB1TzlMQmNBckdUTjV5TlNEM1ZQMWVSMlhWbEFnUXBmTmxGa3ZISm5FamlJNUxWbUFVeHBXZ29wSUNlTlYya2VYV0dveS1DMUZjSEZyUFJ1ZDlWYmlBZFB2ck03dzFKdXdRcVdZNmhJLXpVdVEwaHlxUdIB3wFBVV95cUxPeHhLakJUNXpoOVNHVDRYVTNHTHA2cnpOMl9ubEJBSC12dnd6NHBlLUZBdUF3M2FVRUdSdjRmekpCVWZERU96ak5lOVVoZmUzMFhncG5tQ0h2TVI3dHRza0RmNVEzZGRCUzhLQU5pX0xmc0Q2ZTl1LXVGaHBuTEw5NjBKbTA0U2FaLVBfMkpLLUkzMmIwUGpXOUc3YWJfbk1GVy0xQU50Vy1maGVscXhTUTItck9aUXkydnMwMHBRb191RGJHTWc5R0FSUEZNckZwYmgweHRNOGluc3VQUmtz?oc=5",
    "fuente": "Portafolio.co",
@@ -770,6 +834,14 @@
    "fecha": "2026-12-21T09:11:23.000Z",
    "imagen": "",
    "tema": "mundo"
+  },
+  {
+   "titulo": "¡Cerca de 4.000 estudiantes del Meta recibirán alimentación durante las vacaciones! Gobernación de Rafaela Cortés entrega canastas del PAE en Mapiripán y Uribe.",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcER4eGpSWnlhVWg1QmJTbE5KOXN1VC1FazNYRGFlLU40UHFkQVRURHIyNEdjSHlJcGQzZVZLaUxHYzd3bEJxQk9XdFFXVTNSZE1BRno2WEV6MHJfeU1PVVJoSGI1WkJ1M1RuVGN6Ukx3RGE2aWF5ZW8tdXV2MnRqTUJyb3B4TXlCRkY5bEd3N0tJOTNWNEd4NnMzNjdzeWZ0TDRNbTl6VEM2Ykd5UjRjR04yVThSSkpxZXpCUnRoVUVvNFZQa21rZDlRNzJZbmk4Uk9uSV9rMHMwck5EcmQ4a1JYR3pBanNNWG9Yb2NGeWlyVXp4R1ZBd3c4bEVHNC1vR3hRX0tQbWlBdFBjOXM1dUdDem15QnFlMFNENEtDSVptUFU3UmYybTBsSk5Zb3FfM0dIb2RZVGJpSk1NY0d2ZkZrSWpYSDg?oc=5",
+   "fuente": "Gobernación del Meta",
+   "fecha": "2026-12-21T08:00:00.000Z",
+   "imagen": "",
+   "tema": "programas"
   },
   {
    "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
@@ -1370,78 +1442,6 @@
    "fecha": "2026-12-18T00:14:32.000Z",
    "imagen": "",
    "tema": "colombia"
-  },
-  {
-   "titulo": "Las interrupciones en el estrecho de Hormuz ponen en riesgo la seguridad alimentaria en las economías dependientes de las importaciones",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjRqWGNtY1ppTFUyRjEyU2dXM1pjSHdmc1NRcGUtMEpVRC1uanNVZXNxRGpKSi1jV3FsQnRyMDhYT3JfcTlXLVg3U29VUHp3SWpWWl9Ed0tGeV9OYzEzN1dHYUVnVEx4S25HVWtaazYzeFV0SnlKOHgxNW11MUIwQ0MxRWJnYV8wVTdxcVlxQW1CSTFZQk9sV3ViSk9DS1Fmc0pES2VGYWRsSEtlUHJON1pwRkNTTS1pYmc?oc=5",
-   "fuente": "UN Trade and Development (UNCTAD)",
-   "fecha": "2026-12-17T23:00:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Avanza un renovado pedido de declaración de emergencia alimentaria",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbWJaa2ctdEVCTmlFRFNEVUpBZFN6OW1DVW5iUTQyOXhqcUE3RzdnMlBKb0FaSFMtU0ZPRE0wSmNtaHVOMkUxRENTYzFFSGYzMDZKOEluaTR2LVRJTm1lSlhzamx3MWo5bDdNZkNCV0RYTk9CbXZmdHU5ZGNrdHB4b3FQVmlfeWRDb0thcWhTdlZNa1FJT2d3U0I3YzJ6QTFob1lZMnZVYkdBMU5sY2swSHpFYnFhb2lJdmItUlpFcExLZ28tR3NR0gHMAUFVX3lxTE1OWnNvZjk4N0pXLTgzSm45WnhoVW9kUUMwWDdkMXc3WUgzcjBKUk9ZUkZiaUlSRlF6ZWFRZU9pbjdneV9SMkJidVM3WFYtNUFxWjhwOW9wYlM1ZU8yb1VPdWhyUXJFcGNpdzUwOGJCbXFkdkU2Q0FmLUFpSTl0VDN0ZDlJcHZ0VVMtTWNZWlVpTms5eXkyX2FYdkUwRW4tdGV3R085RnlLRFZGQ1pOb0ZmQmUtT2xxTUZHQnRrekFrMTk3ZGVQSUVTOEsxNA?oc=5",
-   "fuente": "Qué digital",
-   "fecha": "2026-12-17T22:46:05.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Chocó en alerta roja: cinco años de cifras críticas por desnutrición infantil (2022–2026)",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGplcFVOM3c4d0Z1b0JQYk03MnpaQ3lyemEwblRHazFQVnJVQ1J1ajNFUjBkOTZJOE1IeDVHV3IydVJSZWNKQWVVME1NeERMblRuWEpVLUk3M1huekhRaFQwVGRNc0JkVDVZY3NLYjBzM0lxM2gzWDJLODBnNjlhQ3JZY1I5cHR1SGs2SlZuaG5ZbG5HZldGNEtXWld4a3BFOG03MTZFekc3TC11dzlN?oc=5",
-   "fuente": "Chocó 7 días",
-   "fecha": "2026-12-17T22:42:58.000Z",
-   "imagen": "",
-   "tema": "region"
-  },
-  {
-   "titulo": "Desnutrición infantil en Colombia: La Guajira y Chocó concentran casi la mitad de las muertes de menores de cinco años",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUUFFS1hMYkI4Wi1tcVRjNjlWZVRRSElqUDVLbnc2UTBRZE9lQkl1UVJFMzFpZzVDWUZJX0NFVkhHQVJrZEk1aUgzOU5BTXpHRUVpanJsRkotR29mR0NtdHB4X0FZdDdnSkpzUWl1UVlsbkdreG5icFVfT1Q5VFl1OHYtRGlxWXNmaGpzTll4UUlkSEtobVdWUjBnZEE2WVREZk15RmRrS3R3aUszc2I2YjQ3OEFXYmN0OTBmQU1oR1FIb0ZCYzBLLUJPbU96QUNQTGt0eE9obXFnbEkzNmNnb2hVU3k2dTRNQnlFT0RmaGJrMm5a0gGPAkFVX3lxTFBzSjlJUWxNYjZQTVlkb1BlSm1DYWpKN2lKajB6VnppNUdzRm54aVZzamgtdWE1SUZwaGFmZWstNXVNZGp2OXVKQUwzU1lmbnZhX2VVZS15UU5OZEdDZVVBNHFSaTBDYzJQbW1uRTBzNkhXS1hFQWtPX3h2VlFUOHVhQVJvQ2kwSmZsRGxVX0VhcjlsRTJTcEVmTF8wZ0lMdnByalh5UFg0QldPN0JmY24yY0hZeWZHNzU2MS1hNjVKUUhnMzJXbDJldk1sM1BGUVZidV9DY3NnRGxWZEVqU3lUUGNRTXJOTjNpWGtsNmFEZkRMUDZaUWZXRlh0dS1iVG9nWHlBSTJCZmlLR3pURkk?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17T21:35:00.000Z",
-   "imagen": "",
-   "tema": "region"
-  },
-  {
-   "titulo": "Alerta alimentaria de AESAN por unos patés que pueden tener semillas de una planta tóxica: los productos afect",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMnhtUjdMWkNIc1JKOUVwUkN6RlNUc2ptQXdCTGplNU96R01uVHMxeTVCa0JDRnYzSkdsZ29LVWNPY2syUm1XRkI2RGNEWG1WUnl6UDBPSEY4RVBHTkZPcWhFRWstQlB6OHNsUDdLc2o3dGI4djd4dzlwRTcybHNON3lOamV6RXVtaGpCZzhNUjNBOXQ4UkE3TUNwYkdMS20yb3RKbm1abEhYUW1jUzZxUHpORkRHczMxN25xRWkzVzF6RHFfZXBFM2R1eWNRbVdGRHdpa0ZzQjRzc0Y4d1VtN2V2TVl2bkV3SHh4eUQ3WS3SAYQCQVVfeXFMT3EtQ2YyQkZhaG5kNENoX3FpTXZuZWpkMEthSTFxRXFnaTVuTmMzZGQ2UXNkczcwaXJQUGN2VmpMZEM1amdIZzVKTnNhSk9QZG56eUdqa1d0RG1qeTE4S2FBX0RlVWFJTHZ1MmhKM3BkWEY4QkQ1TkUyRHoxSVN0V1NoQVZSUW40TWpBcThuNHFNeEQ1MGl0Y2hoMlhyMnpkc2lOQ1loTlpsUGVMTUZyMU1wOGltY1JPbUdSaDRaWHZJRFBWOTNDMVFzcjNfQkR3RkktVGpfTmg5clRwcllSMzZ5Y2Z3RkhJdE9YTnlYalZ3Q1pNMUdFUjc5QWJfTVplcklGNlA?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-17T20:22:33.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Banco de Alimentos Región Olmeca convoca al Fondo Logístico contra el Hambre",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDhwV0xjZUEtSDNCTXlpOUpTYVo4YmNDZmw0Wl93M19wTWVWZ0FmTHlZOU5GQ1o3NlJvVno0VVM3R2tvcEZ4b0dUeXJydjZTeTFreDYwQnhWNUxDZWVWdDlvaEtRVVMxLXdfOUZjQXcwUHlrdHdMZnRUc0lPZDloekRZcmRFMlF1cEVxZ19EQXhwSnIzWkhOVENnSEQzVTRoN2NER3Vua21fX2dnQS1NaDV0NHZ2dl9C?oc=5",
-   "fuente": ":: Foro Coatza ::",
-   "fecha": "2026-12-17T20:11:40.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Mercados Campesinos vinculó a 590 familias productoras y cerró el año con $13.500 millones en ventas",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrU0NtdGoweDhlcFUzbE50Nld1U0Vzck9vcUdhZW5GNG9lX3VkaWthb1o5TEhGTGtmME5hZDNRdkFfQnltVnJ0ZGZ2NnVvOThPWml1czkzWGs5QkhCWld4WjluM29PMmNjTGZoWHgzQQ?oc=5",
-   "fuente": "Hora 13 Noticias",
-   "fecha": "2026-12-17T20:02:48.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "PAE Y GOBIERNOS LOCALES DE PIURA ARTICULAN ENTREGA DE MÁS DE 77 MIL CANASTAS DE ALIMENTOS ANTE EL FENÓMENO EL NIÑO",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzZHdOQUYxeFNNYXNhN2ZZQjNGcFdTQ3FRT1NhamRaaHFWOWpvZVd1OUZPdzJGbV8tTkl6Um9FQ0ZkYl9ZNXVqQTZDdDVjZ2FpY1E?oc=5",
-   "fuente": "Stereo Villa 101.7 fm",
-   "fecha": "2026-12-17T18:22:26.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
-   "titulo": "Mercados Campesinos Medellín facturó $13.500 millones en 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzhNR3lRQ3BFcFJmZXVENktTTGgwdlhuMVRyeUlCbmdETWpDcjBfMGl0QmNlbFJWdjVTV1Jad2FoRW1GLV9nZGQ2QWdQV2tvRE1TOUluRnU5dzV1OGxJS1dwRjFxaktlT2Z6UEVya3BzMkN0TlVjMnNFMWV3cURqTg?oc=5",
-   "fuente": "ABC Economía",
-   "fecha": "2026-12-17T18:15:03.000Z",
-   "imagen": "",
-   "tema": "region"
   }
  ]
 }
