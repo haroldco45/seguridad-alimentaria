@@ -1,8 +1,112 @@
 {
- "actualizado": "2026-12-26T15:05:54.161Z",
+ "actualizado": "2026-12-26T19:34:48.380Z",
  "zona_horaria": "America/Bogota",
  "total": 180,
  "items": [
+  {
+   "titulo": "San Cristóbal inaugura comedor comunitario Laureles Sur y suma 200 cupos de atención alimentaria en Bogotá",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWFkTnRldnk5VVJjTUt0eFlLOVd1NEZvZ1FkYm55SnNRNXdhYWU0VDFnc3k5SDFpbHdpLVNLT014b0hjTl9mbDh2VWg5ZTNRZ3BoLVd6R3Z3cHNHdkNwVmE1ZXR5Q1Rrd1QwZUV3eHYybmRSazdGcDBFWGxLTldaYnVjTXpUVDU0dnNDSXNKdnhLNDdWYm9lTUpUbjNZYzB4ZTJiOS1xcmtKaEVqUUp6OUhsNENWMGFEZVlSRzFBWEVySDdLWFNscEJDTdIB0AFBVV95cUxQOTBmaDZjVXNTd3pJd180SzhjSGtQbVZ5VThfdk5pQjZkOHdQZ0RORW1BUENYRTJ6dXZhckgzcUVkRnprY0p3MEFpaFNmMk92LUdRNGZkU3VyZ0F4bXJIdE16dm9YT3RfaTFDMUE3ZVJrMm9ZYUJJelN1WU5WZnJkXzdBV05NSEo1X1diR3pkVFVsWWZqQ0c2MGJLZzlvM1NCS01yMWMwRU1YWmsxUDhCVVFVVGdDbnZCekdmX0FjT1Rlc2xPcHFqNkhvNUR5UVZs?oc=5",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-26T19:21:29.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "San Cristóbal, al sur de Bogotá, abre Comedor Comunitario Laureles Sur",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWJQcHRyMV9HeWluN3E1M1Rjd040OTFvZ052dm9FQk5PdnBSZHNQUm1lbWczdm9Rd3FKNFV0dTJFNVdHTVVfNDhQVDIzaXNzTm1LNV80cmVRd1RJeGxpWHIzTmFGMWVOOEN6TWRlSHl4cGR2azhPdDFBOTRucjJZdi1CalhQWGtXai11THFNa1d4dmY2bVJKd1daYXFhX1BqZnVDRm1oSUVsLVdmQ0dCNm5XOG1PY2V6WlJ3bDhXaVNYM3gtMWc?oc=5",
+   "fuente": "Bogota.gov.co",
+   "fecha": "2026-12-26T19:08:00.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "PAE benefició a 333.000 estudiantes durante 181 días del calendario académico",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkRKREtWMjhrMDAtX2tUaTdORl9NTWhHeGkwTEQwNlVHdUVYc05nT2lHc29pRklqSmtDY29ETHRqcU05eGFnQk80MlMtM2hyMWctWUMwSUVHVkpHNllPOGxlTUo1bkVUMUU5TDhUcDdqOTNXZERRdHRDSWxLNHRCYUd0WWVLcVdHOVdQVC1venlGUGxxU0lsdnFRb1hxWU1KTXVCNFZuV3AyWWF6ZHJLZmoxM0lTb2lUaFpiemln?oc=5",
+   "fuente": "La Prensa Oriente",
+   "fecha": "2026-12-26T18:55:52.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "Bogotá redujo a la mitad la inseguridad alimentaria grave y amplió sus comedores comunitarios",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEhVYTROY2J3ZEFNMWx2MmJFYlZuVTI0bV9yM1ZxVGlTT3VtYzJYdlh2MTNybC1iSmRpRVY4M0RoaWFlVkVUOWxHbm9KaGhCckM1RlBpanZkMkpzeGJqNV9Kb01KQmJXdTF5YkJRVTIxNmltNXU1UWQ4RHRwQkpCLXQtMnFqa2wyekNzUGNmSlhBZEo1QVVhbjd2S2xfYmc2NzF1WUxCdjVVYlAycHF6ZUxGOFhyeVVVU0RmcHFPSQ?oc=5",
+   "fuente": "Bogota.gov.co",
+   "fecha": "2026-12-26T18:28:12.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "Desnutrición crónica afecta al 10,8% de los niños menores de 5 años en Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZjNHcmZidGtOb3ZNeEZTNWN1M1BmN2hCQjk5NzVRbWwzQTh1Yy1lM2ZMeFRDSF9Dcy1JZGJsUzFIMlozZnhxMXdDc0FhMktobXRYbDl5QUhYbktTUUhUNmVyNHJ2eG9WeVh5eFNUaTBQMmJuOEZfY2FyQkxDTWJtTWo0MmFaZ3JBZHJlQUlhMWxfNEwtdVBRZkpTd2hEMVROUEY3NUJiZGMyZTdBOVNJb1ZmWWRlalVy?oc=5",
+   "fuente": "Diario del Cauca",
+   "fecha": "2026-12-26T17:52:06.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Murieron al menos 20 mujeres en Nigeria cuando una multitud se aglomeró para recibir alimentos",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSWZzTHRUMHJzQVF2eXI5THRGaDJDbDZJS3JoRGRvbDJKN0EtaDkwb2toNUlfdUFLSDBLWThpS0F3TEpUS1FrRlpNOFRLTlFxMWdqYVExSWt3SldIZnNjTXZMTk9ZY1hxNUFKcUhsSkRxZ0dkX21XX1pKR2Z3RDZDWndnQlpoRHVoOUxWbDJscG9JOWdKMngwTlY2Z3lIazBNcFdTODg4c3BQTmJZc2lRN1BWY2tqV2pvZ2hJTmlJVzByOEhPdm43djNCa1FMcmx1YlZBcGYtVndPWHPSAdsBQVVfeXFMT0lmc0x0VDByc0FRdnlyOUx0RmgyQ2w2SUtyaERkb2wySjdBLWg5MG9raDVJX3VBS0gwS1k4aUtBd0xKVEtRa0ZaTThUS05RcTFnamFRMUlrd0pXSGZzY012TE5PWWNYcTVBSnFIbEpEcWdHZF9tV19aSkdmd0Q2Q1p3Z0JaaER1aDlMVmwybHBvSTlnSjJ4ME5WNmd5SGswTXBXUzg4OHNwUE5iWXNpUTdQVmNraldqb2doSU5pSVcwcjhIT3ZuN3YzQmtRTHJsdWJWQXBmLVZ3T1hz?oc=5",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-26T17:49:47.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "“Colombia debería ser un país que no hablara de hambre”: Catalina Vélez, experta gastronómica",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWU9WWVJlY3NrTmZYNVVCSmp3eDJmTkQ4NDJSM0g1cTdnNGJmSTAwMGVVZ0dFbGlkdVZqdTVmcWwtZkdyM0Z1My1DQWhic0NLNkpuUVc1UThkS1g0VjFCOGl6MEM0WkhJQXNXcEJVSllwSXJlY0RZaGtid3pxc2NXRndfeWF5eXc1ZWw3VTgzUU41Yk80MHMxY3EwNklhNVBs?oc=5",
+   "fuente": "El Colombiano",
+   "fecha": "2026-12-26T17:47:25.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "¿Un argentino para dirigir la FAO? Con sigilo y prudencia, el veterinario Manuel Otero, que ya condujo el IICA, construye una posible candidatura a ese organismo internacional formado por 193 países",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOQ1AtODc5XzB6UVNwN3l4emxXX2pTeDA2eG1zaTd4Q2ZGWXZab3NCY09kdFp3NTBJcXJSeUNlV2t4UFo1R1pzMENOai1JdW9oaEVFMXlXVUJYVVF4cnp3cFVqUXY5RS1XWGRMbU9MRTVLTm1fVmZCVWNhSjBjT0pIdHVZQ3YyTXlOZVBkSjJRZS1vWUh5VUdkalNxYzNiczlDQlZpWUl0NTNkLUdXd0hFZXBvWkg4NjdMNzhrczgzdk16LXRZWk5FZlRQVXVjSzFkRDFJaF93a3FpWUo4NnJ3WEZUQXNmazE4SVdoeUhyMWM5Z3dRZEVtNUZuSnJCLWFKZTdHTDlYVVl5ZmtVODFPRDNFVVNBNHN1MFd0V0p5bmFkQkhUNExOTzBXUHhfUHNfMzl1U0pvZHhGRTR3WkE?oc=5",
+   "fuente": "Bichos de Campo",
+   "fecha": "2026-12-26T14:39:30.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
+  {
+   "titulo": "Bogotá refuerza la vigilancia de alimentos, licores y pólvora",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd3daVnF2Y28tZGRNcTJIbjV6VU5DOHl3QXRIRzF6dW9JLUNJdTRzcGJPR2VrUmt1NnlUUUJlOHRfRm52cTdTWU01VktEMDBrVjBMVlhySFZhcDNzZG10WWc0RFhFREtDdm1jaUdCVmlXbXp3OGVSY2hLQm5uQVhKRkVDLUtzcE96RWc?oc=5",
+   "fuente": "Kienyke",
+   "fecha": "2026-12-26T13:09:57.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Canasta básica en El Salvador subió casi $17 en un año: así evolucionaron los precios entre 2025 y 2026",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb1RKbkQ5c2RiTmFxN3pKZ3RvcTFuWWZkRUpzemZVVEVheGI5SDZXMzlMdktucmNDV0xqQnhlazhjS0Y2MWV2UTB0TmRVWXdEci13N0dlN0I2aFpiOHUwY2JkcjlKVWVfTkUzaXBPYUFrZnNIUUhMNlBMdXhMMkhmOW1JTmVLSGMxUTdvbUJ2Mk5LZDdFRW5DQTV2ZTNpQlpCYlJkWlJRb0ZURkJxcjVGU1VTME9vY3pWb3plcGNJeTRUR1ZCSXJZaWdMYWEtWVRtZmtWNHhiWXJTak5OSW04ZnpPWdIB_gFBVV95cUxQV3BNQTZoVC10aFJVUVB2VnQ3bkNvcG13RzYzZkpCb2w2UUVWVWdXTUkwcnNvc1BiWFRqQkx3WEd5MnlheUwzcXIwSFdfaXUzSS1iV2NUZ1Zac2tLT205Q1p2akFoSG1tYWFzSklBSGVraU52MzJ4ZUVMdE01RHpqc1U1RnZoMFBvUno2aVJ3TnhRQ2cxZmhvQTBqT1hwdjhPMFVrcnNvUVhMVG1QTHU4YVA3SFU1VXJUNUdvb3pRT1R1bExadXlwc3FSd0pjWFJpTTFFS1lmWmE3QTZYV0R6b0VHdWdMcmhqTHJDWllrTE5fMVo1ZlBkMlZoNER2QQ?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-26T12:03:00.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "\"Hay una triple crisis de las personas mayores en Argentina, alimentaria, sanitaria y habitacional\"",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVWozbXdKc3V5RjFockhBSUo3SFVpUVdLVkowMFIzdy12OGJOaXA2RHY2WlRqQXNTMldiQlljNl9YRThjTWlZLW1zSGJ3LWt5b3lmNlJEbXF6MWtEV0V3Vk1tejlPZU5kTzJHMEtMVkNpazFjWC1yWWdoZm5rMFhjN081VmxsNlR4M0VIeUM2dlB5ZjZGcDlNZm50OEwwYmdlVmdILWFIenctOHNBWk53S2NCT3psSnhqT2JUel9ySHpEbHBRSlJhOC1ySTI3Y2VoOVZFVXJIZUdUQWtvbVItY0IxS1U?oc=5",
+   "fuente": "MDZ Online",
+   "fecha": "2026-12-26T09:50:00.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
+  {
+   "titulo": "El secreto de longevidad de la centenaria Eunice da Silveira: \"Bebo mucha leche y solo me alimento de productos que me da la tierra\"",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcEMwajlIZ0h6WHk4U09oNVVJT0w5X1M0T04tNDJoV2hxNXlXb1pIN0tid3ZjT2RSakoxNkFLN09OaFI4NW9RalEwZ3pGQ3lHd1pXVjBUZm50cHl5bHZLTktuSzBIZnk0aFU4NlUzYzBvZTNESE1jOGszNmZxQUY5M1UxckJwUlVLdmN1ZWRIcVc4TjNKeVk4SkhUZlRvdTBhVlJXM2VBRVZyWXp5TU80b1NHV0ttSXoySkx6blhjbU5Tak1y?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-12-26T06:00:00.000Z",
+   "imagen": "",
+   "tema": "campo"
+  },
+  {
+   "titulo": "El PAE de Neiva no puede quedar bajo sospecha",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lalV1VExRbUlrTVFfNnJ1UTVXdzY3SFFpNXZDUW9BOFRNa2V4TVltNlhqVFg3MzMwVUlOWmhYUGFDVFVKQUt2WUlsSTFwWE1rVVBuTGFqT3NIOU15ZDctcDdqUUlZOXJ5ajNiR3FZZGtnV3d0TFBOdlllT012dW8?oc=5",
+   "fuente": "La Nación.com.co",
+   "fecha": "2026-12-26T05:47:00.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
   {
    "titulo": "En plena crisis alimentaria y de combustible, entregan tractores de proyecto mexicano a agricultores de...",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV3ZDOGd2d2VYYklJT2d5dThLNEItdTROa1RadUl0VUxlNGtPVzA4R1pzelJRc21SRmtRSmF1WjhfWnhMNzI1MnFUUktSVWRKbXFjM19OTEpza0U0b2hnMnlBTU5TSjlMYkdDS08yMFpuRXU0OVNSMzJEZTUyQkZlbWx1bU5NVTRnUjFuLWJRZThQeklEZEJKMU96ZnN6WkpuUG44cjZ5UEtPRTNpelpQSDhkckstY0wzT3pN0gG7AUFVX3lxTE1XdkM4Z3Z3ZVhiSUlPZ3l1OEs0Qi11NE5rVFp1SXRVTGU0a09XMDhHWnN6UlFzbVJGa1FKYXVaOF9aeEw3MjUycVRSS1JVZEptcWMzX05MSnNrRTRvaGcyeUFNTlNKOUxiR0NLTzIwWm5FdTQ5U1IzMkRlNTJCRmVtbHVtTk1VNGdSMW4tYlFlOFB6SURkQkoxT3pmc3paSm5QbjhyNnlQS09FM2l6WlBIOGRySy1jTDNPek0?oc=5",
@@ -42,6 +146,14 @@
    "fecha": "2026-12-25T19:38:22.000Z",
    "imagen": "",
    "tema": "programas"
+  },
+  {
+   "titulo": "Estampida en Nigeria deja 19 muertos el día de Navidad; tragedia ocurre durante reparto de alimentos",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYUhqWjRvVTQ0SFdTNmdjNFpjQllLR1pWSWwycHZQX01GWDB2M09rTm8tNjZtSC14bU1ld0x1Ml9kSXB2WUo0YzFQMXczZFM3MzFaZlh6akE2VEk1QjNXQ0tMbWFRTmstU3o2b3p3LUVBRXk2MFRpbHZjbEhBck54LWtnZE5RTDI2TzE4TzVucENkbU5pYU5PZ05IcVlKLTMtRkpzdkJjWnR5UWdUZnFfVzZPalh3eGVlVm56Z0ZyNTlZRWEyWExxN3AzV292dEZtRENr0gHnAUFVX3lxTE9zNDVfX1p2Z0FFcklMM2NxYUZTbnJQaUwybENmRkhVdUtFek1fcHVBR2R4aHNTNTFUZkVqb1R1V0dkM0ZBWW1ORFByOTBiQ2ZaR3J4ZVJRLVZ2UThjTDlSWWxfYlpkSjl5aXByc0wtN3VMOGFIT1Q3dC1ydEtCSXB1alVTV2VtVDROQS1KWTE3eVRlZFM2ZndyWTJ6RE5mNnBDRVJzS01vdk9DdHNEcTQtTUtJenFJQkJwQjFEWVBTSEFUSTVvN0Z0VDAwZFBsN3F5bXpnNE5sSm9hMFJGcDN2aDNVYnB1SQ?oc=5",
+   "fuente": "El Universal",
+   "fecha": "2026-12-25T19:00:51.000Z",
+   "imagen": "",
+   "tema": "colombia"
   },
   {
    "titulo": "¿Es la comida o cómo se procesa? El debate sobre los alimentos ultraprocesados",
@@ -132,14 +244,6 @@
    "tema": "colombia"
   },
   {
-   "titulo": "Observatorio de precios de alimentos: consulta cuánto cuesta hoy la canasta básica en Lima",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTndEcGFWUDNpbWh2SXNRb2ZRY3lNVFg1RVp1R2phUnFzUms0TWc1ZTB5bmktMUh2NDVtRzI4OGR2RlZYZko5eFNOd1diT2swZW9aYmFiemFYajE0ajBrQ29DUW55LUkwdlNoRDFxbU1VeVgyeHBZcWktRzkxRFdyS0JranFfMW1SNVplelJBVlBkWXB6bmRLZHhXRkhvVHRjZDM2VGNmUW5LTXNGX2xNODVPaVVYZmVvSmpFd1lrWGlxY3dPU21Kc2RCTktialU?oc=5",
-   "fuente": "El Comercio Perú",
-   "fecha": "2026-12-24T21:54:21.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
    "titulo": "El PMA habilita una plataforma de donaciones para los afectados por El Niño en Ecuador",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONW00azFYaG80U3R2S29tc1RjbjZDcDRjRTB5NDFhaFBXVDdEZmtFUElNMHQzaTduSElCNGp5X1gySHVPUmUyMjRBVUNLTFlEM25OMXk1Z2FxSFU2Vl9rWFVWTUFzZlhxSXZDQTYtaUV1QW54RWJtTWxXZDNraXE5SUtvVTZoT3F5MFdTTzc2eVRUOEtJMHFqdXBsOUxVMDZWNDV5ZTVvMUZncGRtcFpZWkhYU2xFQk54eFVfMkc3R29LaWlycUh6S1haYjl4UDRrTHBCdlFR0gHwAUFVX3lxTE1aQnFiWWNOc3FlcHhKT05nNFlwTkhGbmNROG9kcDNhRWhjV3pDZnFxME9rQWxjRWQtSjB3ODZVV1BfbHYxYU96eE00VFBjenVVVXBFamNJTkN4VUk1eWpZSGpzZnFkNm4ySzVTZVVnNFc5M181SFpmNlo1S1dyd1NTajJadTdOS0s0bzFnejNvMjZ0aGR5ZzAyaHhXV28zU1cyQjk3NFBIcm9DbGVUaUJKbDV1ZEFwWUtWTTFqOFdqeGRzSWtOTWtob3I2aDBRcVRITEpfQWxQR181SmxncWI5eWNLbFgtNHNnT0pIRDBKcA?oc=5",
    "fuente": "Infobae",
@@ -160,6 +264,14 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZkZJX3h5VlpIaWpfNmdJb09XNGMzLURaOXpzakI2SW9vaTVWc2hkZV83NzQxMF9wMmVMZU5PeE5YVnJHTER6N0g1YTgtVW1GTXVBVnREOHJ5bVN1MWZoTTZsOGpSU0lxWDBZa192ZjJQbEZwWUgtTU1HUnE4YlZkb1JrdG9mb1RnSGZPRE1MN1phbnlYZHE2MUNvdnBCeklSaHo5Z0VDOUhlX0gybGN2YjJBZXFpckhWdENTOUhSZThESkN4ZTFHOFZzejdTZ0dsYzJOZGM4NFNiVWhQ?oc=5",
    "fuente": "IFM Noticias",
    "fecha": "2026-12-24T17:35:43.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
+   "titulo": "Distrito presenta el comedor comunitario de Laureles Sur, en San Cristóbal",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSjhsQzNuWVRHNy10OTNDenc0Z1JfTzRZcndoSVd5Wm55ODdPQjZCQ3ZpNlJJMWZyNHJoUFpYX09NN0stMHJIazRKaDE0MWZLTXdWSkhER3h2djZ0Z1J4NmIwQVlYYnVaN1RJT0FZQ2FyTDlqMm01RnQ0WUxGc3pEbFIyS0VkVDZqblE?oc=5",
+   "fuente": "Secretaría Distrital de Gobierno",
+   "fecha": "2026-12-24T17:32:56.000Z",
    "imagen": "",
    "tema": "programas"
   },
@@ -236,14 +348,6 @@
    "tema": "programas"
   },
   {
-   "titulo": "La crisis del agua pone en riesgo la producción de alimentos en Potosí",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVlQSERhSXVHSVZKZkl1ZHhaZXVvT09uNGFUQURqUFU2b09HT0tPdm4tLUlBUGFPX1IxRTUyaDdjdERTRTlLMzhsWHh4eXNWXzUzckJ5NmsyUndvRHVsMVB3QV8xQnNMV3RZOWpOSFQxSERKOW8yb3l6YlVDdzA1LVo3anlsdENsN2U1Mjh1ODZwRUlxNUgwVDFR?oc=5",
-   "fuente": "eju.tv",
-   "fecha": "2026-12-24T13:42:51.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
    "titulo": "PAE busca llegar a 217.495 estudiantes más en 2027",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGtld256ZzNSRkw1SU5MU3MtdG9yRG9SbVhIS3lWZ0lqbG1EZVhsd2owWEw5OU9BR1ZfM21iLTM5S0hjSjdEUmMzSzR5Z1VTYS1SRFJ5MnI3TTgxVmZkbms0MjBudDFfbUNqNnZyS1FTZUVGbzM3bHNVUmFncUhTdi1fMUFvT1k?oc=5",
    "fuente": "Opanoticias",
@@ -308,6 +412,30 @@
    "tema": "programas"
   },
   {
+   "titulo": "ONU.- EEUU anuncia su respaldo Beth Bechdol como próxima directora general de la FAO",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1o5SmRxLUVEak9qaFpZcXBzLUNLVFc0SWhYUUpSSVlKNnlEeE9xRFVtUXg1M2ZHblJQeXA1NGhGRU5mT0phRzdnVFVEakk4UkIxRllwMzdpUTRQa19XNGFicC0tWm01VG1hb2NDYllxZzhiM3RQVGgwSHNNQV9HSm5rcDhXN3hZVXFzbF9yeTA0WlVieTBEUmdRMUVrSVEwajc1WG81TzJHeWh4S1ExR3RJY0Y0NmhRRlE2ZW9US2dYaFVMT1k3dk5WTjk?oc=5",
+   "fuente": "Notimérica",
+   "fecha": "2026-12-24T10:38:29.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
+  {
+   "titulo": "La crisis del agua pone en riesgo la producción de alimentos en Potosí",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkIyeFlOMG81X3FXRU13eXVKWmdoZGRtQUpTLUtIbE1kdURkZ1I4Y01nNWctd3g5OFZMVGhKSEVLcW05RGZEWTNrUlJ5TTFISE8xaFYwV0Z4WGpNMjk0M2dOZExCc3VtSXVOVEZpZ241dFZvb3Fkbk94VlFGUFZ6d3dGUDUtVkpqN09EbnpTSjRsNUR6eDZZMms0NVp0MjFLX2pMakFNMFBSekVZOFRLNw?oc=5",
+   "fuente": "El Potosí",
+   "fecha": "2026-12-24T08:31:32.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Observatorio de precios de alimentos: consulta cuánto cuesta hoy la canasta básica en Lima",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTndEcGFWUDNpbWh2SXNRb2ZRY3lNVFg1RVp1R2phUnFzUms0TWc1ZTB5bmktMUh2NDVtRzI4OGR2RlZYZko5eFNOd1diT2swZW9aYmFiemFYajE0ajBrQ29DUW55LUkwdlNoRDFxbU1VeVgyeHBZcWktRzkxRFdyS0JranFfMW1SNVplelJBVlBkWXB6bmRLZHhXRkhvVHRjZDM2VGNmUW5LTXNGX2xNODVPaVVYZmVvSmpFd1lrWGlxY3dPU21Kc2RCTktialU?oc=5",
+   "fuente": "El Comercio Perú",
+   "fecha": "2026-12-24T08:00:00.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
    "titulo": "Pese a las advertencias, el PAE en Neiva fue adjudicado con un certificado que sería falso",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSlJidDJOeVhRaHZFaGU1bkpMc1pRR3hhOGo1dVFGZTFCVXBNS1k3NzVzekNNS0FXRzkyMUl4SFl1bmc0ZGtKak93Z0xXTFlnMlJhYW12V3pBMFUwTWcwVzdSN0dVbmZkZ1hYcFh0WnBOSE9OeHc3MElWZ2F5azRIQkNjUlhzT0pQT1d3NzZXbHVDOG9yUHhKQlRaaGEtX3hLWjBPQ0tROWhJQXRzYzJyVm1BVUtPVUJLX2c?oc=5",
    "fuente": "La Nación.com.co",
@@ -341,9 +469,9 @@
   },
   {
    "titulo": "Midis: PAE inicia entrega de alimentos para familias de escolares afectados por El Niño",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTN6VGJvQ0I0M0lpazFwSjJUQTVTekZZVHoyVUFUSklRUUtldkExblg0MTVzUjF4Qk56NTRnSVFyZksxSXJoUWRHNEV0bEF5bnhlU19Sa0hjU3RNaG1nNlZmb2ttT093RVZ5VG9tUjFRenNRV2JPRmJkQ3VsNjA5djMyS2lLYzUyZlR2VDE4SlptS0doMTRNYlFTOFdmUmc0ajJzYmljamFIcTJDLTF5NzVfMmpVNXhiZ0FFR0hZNkptdw?oc=5",
-   "fuente": "tvperu.gob.pe",
-   "fecha": "2026-12-24T01:17:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGVDVksxN2tfSHFJeVdqbXlmNjBfTnB5NW9CQ1NQQWN4VmlMU2lnLTNhcjAtNjNrenJ1dTE0b05DZm1jcHIySWoxTHRObzhHdVFSb2Y3RWdTYXVKdDBvaE5Dd28wQkdqb3pBbDNYd09GTUtBSXRZdTd3aWw1UVZoRlJoUTBPS25MOUdWbFRxRjVRUXlBeDAzOXpVREM4bVprQ3FXZHlHR3lxVGg2bzNONFVmTUdNZGkxSkFEbms5dEtzdW0zYlVLdkhvSklYOFZFdHdpcHhn?oc=5",
+   "fuente": "Radio Nacional",
+   "fecha": "2026-12-24T01:43:01.000Z",
    "imagen": "",
    "tema": "mundo"
   },
@@ -394,6 +522,14 @@
    "fecha": "2026-12-23T21:45:50.000Z",
    "imagen": "",
    "tema": "campo"
+  },
+  {
+   "titulo": "¿Cuánto será la cuota alimentaria para un hijo en 2027? Topes máximos por Ley y sobre 1 SMLMV",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVF9kdU1oUXo5LTBTMHdUTldTMjdYR3RVT3pjRkt5cTAtSzV3MURhT01UWFVKMF9zYUE5R25Lam9pLV8tVjJCWVM5emxQcVE0YWlvQzZwRGtGTFJrU3NDWHo5NmdybGxIYzU1ajJNMFJrSExZSm9DUGJaelVzWGdwa2RvNHVmZlhZVm1xdXdiVkNpdzl3RFFZMHhfRUpJR0xGQkJCbjF0b3NhRWJVMzhzOXBEejVhTmJRd3JFYk1PUXNFUkVY0gHYAUFVX3lxTE1RVks0OXlvZGRaVi1hUUhrd3RxdEVsNUsweG5GMkFzTHFKNUkxZGpna0RmUlhTbFA5b3AyMzNia0l5WThfcEhHczE2YjRkRG1nS1JyWmptNkFrZjRkQTlKRjBoT2FzQ3N3QjBLRGgtb3RCNFpwYnFITEdQRkxFQmhoZ1ZjY2dZckdDdy0wMndfTWlDYnZ2VXlNcFBDQVVFZDFNWnBwMUdpdVQ5T1NpbjRYNW1ETUhrQl93RWhpZktxOGtvZ0F4MG9oSlUxTW1pUjhCdTd1QThXOA?oc=5",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-23T21:39:33.000Z",
+   "imagen": "",
+   "tema": "programas"
   },
   {
    "titulo": "Brasil: la inflación adelantada cierra 2026 en 5,08%, con los alimentos al frente",
@@ -464,6 +600,14 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWV9vTEw0MWQxZUdMSnRmaGZ5bTBZS1FYSnlQbURrYm4xOU5aelBkTEpJeHpySVpTYnM0bGhLZXRSS3VvMTRrMDFxbngzTWVwYV8yM0ZtUG4zblhJcG9XTkJGT0oxQU1obF9ZMmpadDBvNk9nTFRaRFVxdzZFUUV5eHk2OHZFeUZmZ0RvUW5raE9zenBpd3FJY0xYSXBZQUhLTzFWbTdwSl9MVkQ4c3JWVVNIVi0yVWpadHRFelNPY05OOHd4YVhkTHBhcDhrUmtBc3JFZ0NNLU5OaXhNYnFXag?oc=5",
    "fuente": "HispanoPost",
    "fecha": "2026-12-23T17:40:07.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
+  {
+   "titulo": "Más de 8 millones podrían sufrir hambre en Sudán del Sur",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEdXMVp4aHlHOW5WVG5CSkt0aU1WZUM5aW9sVFRqdG1iS0t6MzFCRFFlbkdxUnQ4cVNPclFibUtFd3ZSWUdrREJvT2pwWW83cWJqQlpqb0JXa2RGR1AtRURXcTVBWFRRdVk3MDNVNUVUVjA2elR2Nl9kQnFzZ0luU1FvR2xzbHEyNUVIcEstX1Q3LUFlTmFzc21Fd0k?oc=5",
+   "fuente": "Yo Influyo",
+   "fecha": "2026-12-23T17:38:56.000Z",
    "imagen": "",
    "tema": "mundo"
   },
@@ -602,14 +746,6 @@
    "fecha": "2026-12-23T02:57:43.000Z",
    "imagen": "",
    "tema": "colombia"
-  },
-  {
-   "titulo": "Bogotá redujo a la mitad la inseguridad alimentaria grave y amplió sus comedores comunitarios",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEhVYTROY2J3ZEFNMWx2MmJFYlZuVTI0bV9yM1ZxVGlTT3VtYzJYdlh2MTNybC1iSmRpRVY4M0RoaWFlVkVUOWxHbm9KaGhCckM1RlBpanZkMkpzeGJqNV9Kb01KQmJXdTF5YkJRVTIxNmltNXU1UWQ4RHRwQkpCLXQtMnFqa2wyekNzUGNmSlhBZEo1QVVhbjd2S2xfYmc2NzF1WUxCdjVVYlAycHF6ZUxGOFhyeVVVU0RmcHFPSQ?oc=5",
-   "fuente": "Bogota.gov.co",
-   "fecha": "2026-12-23T02:30:00.000Z",
-   "imagen": "",
-   "tema": "programas"
   },
   {
    "titulo": "Nutriólogo Joel Salazar explica cómo disfrutar la comida navideña sin descuidar la alimentación",
@@ -804,6 +940,14 @@
    "tema": "programas"
   },
   {
+   "titulo": "Comedores comunitarios en Bogotá: 1.209 personas que viven en pagadiarios recibieron atención en 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MRmJqTW1ndHpTb3F0M1R5U2syNWNTN2JBT0w0Q04zdGJGZmk3cHk0WC05bWJXTEFodkxoQU51M0JLblltVldqdWZFd2dLbU5DQ3NUcy1ISm5GdkU0OFBja1VSbWxkZ1ItVHoyNXoyb3A1SW9OOHRyaFVJcw?oc=5",
+   "fuente": "Wintor ABC",
+   "fecha": "2026-12-22T13:18:04.000Z",
+   "imagen": "",
+   "tema": "programas"
+  },
+  {
    "titulo": "El IES Nazarí impulsa una recogida solidaria de alimentos para el Banco de Alimentos de Salobreña",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSUhYcEhYV2Q0Nnp6SUlzeFlNQW9hMEc2UllEajRtWnpGZjZYRFMyeVl6cWdnQ2NCOXN4eklhQms4VjdjVzBRVUs1Q0FyU0hBYW8yYmxuMm15SHZLTEJRa3J0cWZ4X21LczR4d29td1duNmxyLV9XbTlmMkhLeGV2NkdLMmJtTmdOX2xuVUhBWV80MzVFdTJfdU1NRF83dTlGWUZtNHFOZ2N4eDVRTTNVY1VxRkk1MktFMXBHRXU3Y0VnWlU?oc=5",
    "fuente": "El Faro Motril",
@@ -976,6 +1120,14 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbURhcHQtLTF5cmZVLTRhNXJYLW9vRnZQS244b2JkYm1NTHFhN1daUTA1N2tyR21CQTNmdllFc2o2NnQwV2ZydmpxcUkzd2xQazFJRXlfUUxmYTF0TjhFc1pCLUhhc2J6VTA3WE1zZVpCZU1rXy1wWTlBT0k5THdWQndiN0JIOS1VUkw2dEthd2VNUWktUWkyTlRMR2d2dFpZQ1B3SHltMThBdjhiTXBpYXFBZWpoNVRDZlRMWmZDNUdzWWJFTFBITG9IU09mbWZHYldMV01HX0lyZ0ZwR214NXF1NWxHOUxPZkc5Sjc2WTB2QQ?oc=5",
    "fuente": "Revista Semana",
    "fecha": "2026-12-21T21:23:47.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "SNA y representantes del sector alimentario conforman comité de crisis por contaminación del Mapocho: “Somos víctimas de la negligencia de una empresa”",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbFNyRHVEZXNDYVl5RjZ4MGplV0dsbHpNLVpYckN4ZHRXTWE4VkFZVjBaZjUxZGsxWVg1S3ZXSnIwMWJNUDZ4cGNZajEyak1zY2hUWVpKemExSmNleHZVWG9xUDdsQnpjaXRsZDVWSThTcjJEcVplRzdUeEx4UDdDbHFHZ2thRVBlU183S1c1bW1vakdmd3VwS25rbzVSNGx4cVlEbU1WQ0g5Rmo2MUctd2J6NGRYR01JN2pZVzFSaXhLVDVBZUdJOV93aEkwZ3hWMDViUUtUNTRZRTBGa0p4eXpxNDBVVWZBWUNuMzVPZFBKa3JIbUVvZ1ZTWFhtdl8wWEJQRnAwNFhMVmc?oc=5",
+   "fuente": "CNN Chile",
+   "fecha": "2026-12-21T21:03:27.000Z",
    "imagen": "",
    "tema": "colombia"
   },
@@ -1290,158 +1442,6 @@
    "fecha": "2026-12-20T22:50:51.000Z",
    "imagen": "",
    "tema": "campo"
-  },
-  {
-   "titulo": "El Niño golpea a Latinoamérica con al menos 75 muertos en Ecuador y amenaza con una crisis alimentaria en 2027",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbmhVbG1kbEptMnVZOG0yRU83RVlsd2NubHBKbEhWZkdIYnFZUlYzUXZlTFZPYTNKUG1MMlJjOEt2VGZEVGFrYWpKTDJLUEE1Q1hNUGltVlM3enNzenJxWXFWbm1xTDM5N0JHNkpnRXJveWJKNGRWaWprd2szOTNKbGp3MVg5VGRTci12VjgyVHpLWWt3YVpwc2FIemN3MG5jRDVVUGljeW5UMlY4bC05c0pidFRCTG9tRlU4N1JDWm1NaDh4MDN0UGZWYTZBRVZsTmwtOHplX0RMeFFtbzhORGd5MzBiVG1HOXFHT1JtcnRxWEN0OWFXdjd30gH_AUFVX3lxTFA5Vms5TVFaVjBDQjJ2b1FYTnplWnFQc1pqemc0Z0xFUXprbHZVdDNRemhHMzU5Vm5oZ21iSkVGbmFyVlBqYjhpVG45aVdsT1YyZVhDX1FuR1ZtT0RvZl82T2NLVzg1dGVwc29tYkpUSlhWeWJUSFpURjVlcUs4aENQSGtOUEZwSTQwa0ZTaTFuN2VZdEtDZ0xza2t6c3lsNWdFNUFsSEluY3hQNTZYcnlEZmcxeWZoQmJOWTRKTXd0RFFES1plc3Z4OEdZVHp0UTNTa3FpaFMzRzN6NlI0TkdtN2V5a1BwOHpLSnV4dEVfS2xpVmctbmtfWDZacFZTVQ?oc=5",
-   "fuente": "América Económica",
-   "fecha": "2026-12-20T22:03:56.000Z",
-   "imagen": "",
-   "tema": "mundo"
-  },
-  {
-   "titulo": "Fertilizantes quedarían por fuera del impuesto al carbono: Minagricultura anunció acuerdo con congresistas",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVWtGUlR1OVhNZUYyUlI4TEZIVzJQNmF2MFFSbmIzNV93UldBd2dSSnU0WERsLVRkYkVDbHE5OXh1RXNmZm1uZDhLSUtsYXpWSjNLUG1kS1ppV2ozZGJqWHF1Y2E2NldXS1VHSTR1ZWNHMXRuVm9zYi1NRWtJZVBzYVUzcHhISmlxQmJQMUt1SlQwVHRFOUR2TUpOOEZoTEFzdXVhc3ZYZWdxT1FmbTUwd1hNdzREbk83Q2g1bTFhUXM3MU5QRUdzMk9GWTVTMWtHQlNha1B0ajVvdGNLQjNZZXBTQWJNM2_SAewBQVVfeXFMTWN0WGM1cGtKM205TGR5NDR5WHAxTExEQ1JGV0V0bFFPbFByTS1YNVFVR0Z2UUxOYVdrUXVBZ3NDd0RsNFRZNllCYk80dXVhMmhTM0Y5TnAzZ1VkVmJDVE5SamZhTHJJZVdaR0pKcUpCcjlaNENaT2FVU2EzVnZnY3JMVTlpcXZ5UV9ab0tEMkg4QXdXaVdIUXBGRlFHbUFob01aUS1OUzFweWY4WjVhN3Rrc0Q3cldiTG5BWDBDZ3Z0S2xxajBqU01KNmNfaVpWS3ZyTTVIREhiNXdoVUhyN2FZbHRCdzJKUzA1eTg?oc=5",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-20T20:51:48.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
-   "titulo": "Un juguete o alimentos para los más desfavorecidos a cambio de un plato de migas: el Belén Viviente de Mérida reúne a en torno a 200 personas en su duodécima edición",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNOEp4bENLZWVpTnR3X3NQUkItOE5FTms3X1NIZjI3S2hzVmU3R0lBNmhaYWZpWG1qemNzQ3BRRlpwVU9oTUJLZjk5ZWliZFM2bm4tUW54SkZWbEtubnVXUXA2OHktRnNtRWM2MVFaVi1qMmJlVEpDMlRIVTMzbFBzV0pNX3A0akF3ME96U192SkpvbEoyQWRSQ2NYWUFLSkNoTXBkQ3cycVhiZ20wcVNtdWVFek41M292Z3RNeHM1RUg1cEtNN2hTZXh5RFlzV2h3ejVPYnJYLVl6QmVNV1hSM1Z5ajdObU56YkM5cU5SZVFjbC1fZEVRZk5mWnVmMlV0WjMtUnRLa3pISnpkS2hFY0pYeDBHOXJKOHVTa0RMcVdSdTF20gG4AkFVX3lxTE1TOUFnbnFoMGxQRjYxLWN2S01UZEhjXzhoaUFrVzNLSndfcTJITDJxNGo3T1IzQUFTQzI3dUFvZF9GR1B3ZXJSNGRXb2tLMFl4MkdGV0xqUHJYX0tVY1RFZ3lxT3FMM21ESnZmdmk1Yl82RkpodU5BWlU1REpQaVdPSi1McmhZamQzaFJnOGFVWDdGTVNzZzgxQWxrQWdqNlJnRFFESGVYdFFXWTdvVV9oZThIc01BMy1ROXFIbE0xZGl6RGNCdjRaYmdHUWtKVTRLWkFETzdnY3dwd2swTjlBWVlBclZNaC1mekJaWXZUbnZCTlZ0RF9aWTNWR1NmMURENXM2T01LWC1QOWZoUVRQZ2pCQUZiTjZYTGVXa1h3S1Vvbl91TmItRnVaaWlaUE5YSjk4eV9RWA?oc=5",
-   "fuente": "La Razón",
-   "fecha": "2026-12-20T20:28:12.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Josan: “Coudet nos tiene que dar hambre y ganas de sacar esto adelante”",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0VLTHdiM1FkenVjNnRqODVfSlB6VUxYNko0OU9ReGNhX09XMlBRek9pX01fUGZ4aDJ0Y09pVGREanlSZFVRX3VDcXFrYTdFR1hxU3ZLb2tOcktpVEQxU1puNEM0TTFLUkJYOEU4WWFWQ3dOcFZRM1hEODdRQkk2RjJIcFBkLWxfbGxnRWk0UzZFSldZMm42TElTRmI1NFJ0dkxCZjI1eTFOU1p0VWfSAcIBQVVfeXFMUC1sTGpSUXV4S2Z2QktDWlo2c1dVc09pZHJ0UVZpb0RtTzZQdHNOSkItOGxoZkdTUWllZG5RaEpoLXZCVDdVZ0FfNHhQNXR1TEROWV81Y1pxRmZHUDFzWlVvUGFrMjVibG5fX043V055amhta0JGeVdCc1B4ZXYyUnd6QVlKWUhmOXlBZ21XZDVoNWg3ZHQyMGlfNGpHTzBhLVU5T290dlRBU0s5ckstWU5xeDV2WjY2cFl6M21jakZlUEE?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-20T19:34:09.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Ministerio de Educación fortalece vigilancia del PAE en 21 territorios",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZm1raTlaS2pSOWhkSzRXNlRIcGtmcS1talptT0duQlppOFhJUGRyOVVRNVhyMVdhS3J2Z1NUZnhtaThRZFhPNVBTVk9Vd3lrUFlNSU5QdnRYV2IxN3JoOGg2UWRyZWdIWnloZnhjM1lMZnptM1pFaXh3R3hWRlZTZ0JQTmVOV2NnakloWDlxSElfdFRCelYzSFlIQTRIYTFBVjhVODU2N2hKdUdoUWdLTg?oc=5",
-   "fuente": "El Nuevo Siglo",
-   "fecha": "2026-12-20T18:48:56.000Z",
-   "imagen": "",
-   "tema": "programas"
-  },
-  {
-   "titulo": "Autoridad de Tierras repartirá alimento fresco en la ciudad capital",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbW9yQTh3QVBHVzFqcUEwbzZpdUo4X2I0aWdMdXM3emFGZUp4VDJFRGNYQ3FFQkF4LWI5dXAwOWxzS0JpZTVrSk5GSm1EXzFXRnlqOWJ0WU1NTUJ2NTU1eWtfVU4tazJEcEl3TmlsdFh5U25HcFhHc1NYSjlXS0g4RnVtNzNHZ0t0VG5zZlc1ZHN2MmR5aFQwQ0M2YjNGMHlud0dTT093QmFBXzVCYUJ6M3lVd1FIRG40cllkczhudmJoOS1vWjJiSE1tQ2U2ZnhsR3o4OF9qSlBHaXlsZXRhU0w1T1RVRDJqeDlhSVNxbmjSAfYBQVVfeXFMT3VGV1RWaExJRXhYSzVYRTVUWTNOcE1BQ2lENzJ3XzZYVzNRekVJMC1ZanNQVlNKSEJIT3UtQURKWTYzdEdZUDNaLVZETVN5OXhNOXRzQXBEcDYxaXMwaU1Oc2FVcnRtQmxjSlpXTy11Z01YWTFJNXUxVHRVa0hoUVI1UHN1QVExZmozYllvUjZaZ1dWdkl6MXBJbDdJeVVOSnluNC0tTTRmOEpaSXhfeG82T2J2dHVaRFNRUi1LamJpYUs0T3BuMEQtNlZ0SnVJUHdwRWF0V2NkREZha2FiSkxITEVUdnZiOW93b1phWGtVTGJnVTVB?oc=5",
-   "fuente": "El Vocero de Puerto Rico",
-   "fecha": "2026-12-20T17:48:00.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "El campo bolivarense se toma El Campestre: frutas, pescado y productos campesinos a precios favorables",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSTE0bDBBcGtmcXhjaEZUaFdOMkRieXBEaVhiQmFGMk5nVkRXcjB5cjZQOEM0bWszLXc0THl1anJCRng2RG5BaVlWTXI5ZVFGVk9hc3JLM0hyNU9oRnpNRE1jNEJmNHI2US0tb3A3NGROUkw3ZlBldkhuRENuaWlPXzJUZFd3M2dVMk5reHFBeHYtaEg2LVp3Q3A4dFhvdXhQUkVVWkt5SXRLNEV2OUR4dVg0Z0dpNnBiell6UDdOZTZGOWxZdGE0SzhpQlctTmc?oc=5",
-   "fuente": "PrimerTiempo.CO",
-   "fecha": "2026-12-20T17:40:17.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "'EL NIÑO' PONE EN RIESGO LA ALIMENTACIÓN DE MILES DE FAMILIAS PERUANAS | #ALDÍACONELFEN",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVhEUkE0YW5DUWNsWi1fYmh2a0VUZW5nWGt0ZU1nam1vMFdRbTFzSnFvLXJYOHpwdXF6VmpPMWZ6RlZoalVaVEFIRjZvcUFOcy05R3JPWVlZQ3UtczZkS2FPTDFCRDhYWWs1RlMzcUVBUlpYT1c5cHU4WWh4SlNuWVVUT2JVNVVfbXpEMFlJb21aWjVRS0ppMmtvUjBIMi01d0dDWlFIMUdYcmc2dUZmUkFCbUxveUJFcjJFOXVR?oc=5",
-   "fuente": "www.apnoticias.pe",
-   "fecha": "2026-12-20T16:58:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "La subida de precios reduce las donaciones a algunos Bancos de Alimentos, que avisan que la demanda sigue al alza",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Q5M2NiVERhRmw3ZEl1NktvalhNbGh4OEQ3a1Ntc0RpNlIwUDZqbDIwV2hXT2d5d24wMG45cUlFaFN0WDFKdldQeURzak5PMTY5YXB0VFlEeDlXcHRDLTNBM0dtVFpoTFFHM29GWXRWRjEtcEZNTnU2RExlQ29vTkFsRy0yb081WmxKbHVCRUlqME1VYms3WHJZZEthT1JrRGIxT1BLZ9IBrAFBVV95cUxOcWMzNUpLMmtQZFZKLWxoZHJGNmJKcHZOMmdpWFlPSFJiSzNwTjkzNV9BZmdsUWxGV2FvSGVMUVNETEVpTEloTDVrcHBKS3FlRVowOGdPVi1jWlp1RkI2OVhXWVo3MkpocEh4YzV1WXF1aGkwRzZqcUQ1akt3VVJ1anJlZ0dYRDdCWWwtRElmb0NlTkJxeDJValZvdVl1ZU96WEpUb2JmU0JsR0pm?oc=5",
-   "fuente": "Diario Córdoba",
-   "fecha": "2026-12-20T16:46:42.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "De los restaurantes escolares a la huerta: así ganó el PAE de Medellín el reconocimiento PAE Verde",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QdWQ2V0ZsTXNlQ2c4UjJRbXZoQTFnNHNvREJZR25maGF1SGRDa1YzVjBrZWhZMHBWc1ZFMXhzZWZkcUNzMkgyQ3c4R20zc3JiV1BlYm5BNlJpRUx1SXVpTFNYeUFOTlMwMlVhSncwR1VzLW9RZ0U2TzNVTko4WjA?oc=5",
-   "fuente": "Telemedellín",
-   "fecha": "2026-12-20T16:46:16.000Z",
-   "imagen": "",
-   "tema": "region"
-  },
-  {
-   "titulo": "PAE de Medellín recibe reconocimiento PAE Verde 2026",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QdWQ2V0ZsTXNlQ2c4UjJRbXZoQTFnNHNvREJZR25maGF1SGRDa1YzVjBrZWhZMHBWc1ZFMXhzZWZkcUNzMkgyQ3c4R20zc3JiV1BlYm5BNlJpRUx1SXVpTFNYeUFOTlMwMlVhSncwR1VzLW9RZ0U2TzNVTko4WjA?oc=5",
-   "fuente": "Telemedellín",
-   "fecha": "2026-12-20T16:46:16.000Z",
-   "imagen": "",
-   "tema": "region"
-  },
-  {
-   "titulo": "El aumento del precio de los fertilizantes por la crisis en Ormuz amenaza la seguridad alimentaria global, según la ONU",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fTjBOc3FKSk1RSDNqZ0N1M0RNWk1KbnFzTV8ydFVrNGdrdzBxTXB5LXBEdHNWRVZnZm5IWlRmRC05dnZRemZQUXI5SnlDLWVnR3RlMjZGNldNc3A4TVFVdmtCZVlJQW04VHFIRVBJX0ZXY2Q2V0FV?oc=5",
-   "fuente": "EcoPortal.net",
-   "fecha": "2026-12-20T16:37:32.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "Con pan y café van a la escuela: comedores infantiles combaten el hambre en México",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbDZLUXhTYkpxWWRiVGllMUxzVmJmSHBrbk80a2JxdzM2ZlVmUUNuVXMzREVLUDQ4ZUEwR2xtYVBreS0yWHRjT1VoRzFmVG1QMWJZd1JPU1FoRERIb1A5eDhBTzQxNlVXb21qRng2cHZVeFZVVGtYRlBkR2wxZjcwdWNpaV9SbkxWSkHSAYoBQVVfeXFMTlVUa2hfYXg1MlFTbUVDVWNSd0dWcm5qRmRvYmszTE91eTZRYU13X3dUQVdPcGJhY21VSi1uUFpmV0l1UUNYOHQtSGRod19nWWVGZGdQanlhdjMxdjAwSHZsM3dFQzJNdDBoUVFIUzViTmhCQUgtVlQ5aVpCdFRDV0FEWGZGdlNJZFpB?oc=5",
-   "fuente": "MILENIO",
-   "fecha": "2026-12-20T16:28:00.000Z",
-   "imagen": "",
-   "tema": "mundo"
-  },
-  {
-   "titulo": "Honduras espera frenar el avance de la crisis alimentaria en 2027, según la SAG",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3BXcnFxeXV2YmJtTk5aMWRrNGcweTRQM3p5eUFhYTJXTHNpRElJMk5mMmxJNmNld0t4Q3FvcHN1ak1keGlyNk1EMlUwX1FNTlRLZmdFcVBnOEpvYTlnSWZIX1dqM2stUHFFUlNTOHRBd3VxaXVYQV9lX01RS2pBM2lqT3MwM1g1YWVQLUdob0xVdTRNLVRCQmdPOTM0VG8?oc=5",
-   "fuente": "Proceso Digital",
-   "fecha": "2026-12-20T14:24:23.000Z",
-   "imagen": "",
-   "tema": "mundo"
-  },
-  {
-   "titulo": "La OCU pone el foco en uno de los alimentos estrella de la Navidad: su precio se ha disparado un 51% en un año",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0JLUW9KeTdjLU81QzY2N2oycGt6MExNUmFWR3lmNDRUXzRtUHdhODNfQV9xdTVMUkVWb3hUakwwbHV4NFU3Q0V1ZzBXZjd3Q3NaS2gtMTdZYmh1MjQzaTNIaHB2azBhNk0xY2lqazJOR25kMVM0MngxXzcxSXV1ZlR1cnowc2ZJX1Y3MFRNb1lRNFg4WnZqYUdrQjhSVkVvNXBGY2VSRjBiMjN5Mkp2cy1hdkh5YTdSdjluMkVKV0pOdHVDcVpOam9UWVdZeTJBdlRDOVAyVG92blNTbmJ2Z3dGMTZlNjQxY3fSAf4BQVVfeXFMT3RpZW9NOU5wNHRJTy1mTTNIZ0tMTW9Qemlva3dJNV9XeFpLdzJBdjh5MVFYZEZLcGVEbm1BWGZ2emtqWVhFcHVuMS1SOTBTTzFkdV9JTlhuVFBhOXY2Y0s4Y1F3TnhiNXgwRWVaLV9iNWFOVjV1cjlNbXZhVHRUT0p1OUFIZHBuZTBrZUMxblIxbWN0REdac2VBQUpYNTNyNTB3NEoyMnhPNkRNT3czaHZnTWVhay1xNWVFZmQ2TkZrNUY3YzhHRHhzbzdtWFJySEE4Q1p2Sk9EVUNfSUtNWERKdUE3TWlLajhWTGE4UHhneWlhSllUaXR2Z3BLekE?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-20T11:17:58.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "Hambre, desnutrición y muerte: el reflejo de la crisis de 2001 en San Juan",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHU0UVUxdEVWYzdSbTRCRXpOcno3Ny1QVEdmOGxMQ1BjQmxDV2htN0Jib25uVnB4U3pTLUVKeUpRdkdMY1FNejNfaGNQQUczc1FKVXhlV1J0NUloRjh4RGxTMXNaVlBJS1VvanFMbkZuUFNaSk1XUFVaSTVfSElST3hMRUFFUW10MmxRdk1QTWRfRU9QLUlQeHBBNllvVm1ZRE1aLXlnZnpPWnVzUEhHZXJtZVRlZEpwNUhfYVo3SmFleGkyb2laT19OZ283aW9GZjhVMEZWNNIB5gFBVV95cUxOWjRXRnlVTDdzMjhPa1lOeTlSdGZiZ1VYazBCcTh2N1NXY1dZUjFyNkZ2STkwUWNNT05PbDhsSWlOSzhKWTFoYk1oaGp3YUpJYVdpRGhSSVpfQ2JJOWJJZmdyWlhYZHlfb3ZCYWozbTNlZ1hnRTlTOGQ2eGE1WmRjV0t4OW9meHBjVzFCT1dfS25zWkRBMXRuSFhpZExtRGdSU2N2OGxIakNnYjdiblhsaXk2NGdjWjZpc09zTG0zQlJVazVBQmpMazlYUHQtZU1QZzRQOG5BWklub0l3MGtxM25CVGlTUQ?oc=5",
-   "fuente": "Diario 13 San Juan",
-   "fecha": "2026-12-20T09:56:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Yan Geling publica en español 'El banquetista', una sátira del hambre y el poder en China",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFBWRE9XU0dEZ2RVcmw0Y0xLNnBxa0tYRXNNT0JLZ29obHM3SEh6MklIaUNNNFNud193Q1l1YkVVb2xxN3MwUVZUZVhodUJuNGlDYmFtSEpOSGtvZ0htbEUzd05GclIyS243QkNCRFdlNnRpRW5KYTh6TFNCdlI4R3Ytbm1QU1RPaGNLT0JMNTFnRFdQaG1XeFZ5SHNlWERVd0dTVzFSUEx1ZnhJUXNXdHkzRWk0clh1a0Vkalo0SVVGT2xJb0FDaVN1RG1VaHdLS2kwY9IB7wFBVV95cUxOeWtIQV9uQ3N5X3REV0V4d2dkaUFDanNMbTBUcWtiOWxYekloN24xak95TkpXVHl0X1dQM09FR2hBRmpTODNnY2U0dGNFb1NJbmNhdTE5MlhZZTdWVXRRbHFSdG5TNHhEMlVVYmlSbWJ4WHJHX0FudS15RzBOalFSaHZMMDBZTmwxT00zYy03VkNuZkJJVXkyVEI0UzNES1REZzlOUjlMdy1qS3QwNXpRVG5FNzZBeFlLeks3NHJqRlQzS2dOOTRlTHU3akI5T0pQOHMxQndmZEVxZjJDRkRkakJJS0p3YkN1YkM3c3pNOA?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T09:16:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Planes en Bogotá compra en Mercados Campesinos 19 y 20 diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQnNMRlhfbUg2S3R4ZExVbTkyVGl0QUlmR2x0ZFNzQjR2b2g2elV5d2lyeFVkS0phUjFEMmFQRHg0dkQ3WFJsMlhmUjRndWF0Q0tPTWNLa1FWY053Vk4zc3AyWWs2WEFNLVY4bzE3SVNCM0pkTUlSUVVBbDd4cWIzc2tJdkJmcXFDc3FPeTl1SXFVZXdIMEZYX3pFLWR1bWhkM3NPWE90cEVRZXlhdVR3YjAwbEdJOVdB?oc=5",
-   "fuente": "Bogota.gov.co",
-   "fecha": "2026-12-20T08:00:00.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
-   "titulo": "El Niño precipita al abismo del hambre al Corredor Seco de Guatemala: “Lo que queda se seca y se pudre”",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTJlUXdWV2RMaEVQMGtzN1ZLbHcyNHcyaHczeWNsYTNyTEJubTlVUEJ1ZXA0SFRpVEdhdjVSY2phX3lZbkZJT2R3a1FxbHVEQ2JvTUN1anlPMUxGSEtpSWxyZzZHMmYtSVFOMWhORG4zTWRpWFNxVlVMemwtbm1MelFySEIzOVFyb2tOWkh3NFpsckJhS2tVTW9ibHNfWnpBanFLdVB6Sk9FNXh5VHFiYTNodXZLV2dEaGNzUkpadWtoa1RvakNSZ3hMNG9SR2d6SmUwUnluRXZBVGJfRW5EWTJmUTHSAfgBQVVfeXFMT2RobW1qa1hScUlyTTFiSlVvSW1mYzRnSk14RVpIc2xQbV9HZm9iTVRaQk1NbXpWNVdfQ2JFT1QxSmd4Qlk2VEJWVGw5TXY1dHZWNVdVRUh0RXFzenB5bEE2b0lEWFdQbkpfT0RjT1Q4QllTdmNqSzV0aGhRWFlEbDBIOWc3T014MUo1R3R5UGhza0VLLXRWYWNiVHU5b1lZaDN3Y0ZJenZEck9pSkg0b09hU3UxRzJmdkhYc09zWC1SQ3RLVFNGdGZPYUpVRGNEdWhlWFo1ZkM4UGlKbklpcWZiVmJkN1JKUkN1N0lNVzB2LUxLOXpLbmQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-20T04:30:00.000Z",
-   "imagen": "",
-   "tema": "mundo"
   }
  ]
 }
