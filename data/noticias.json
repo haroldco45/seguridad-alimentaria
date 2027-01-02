@@ -1,13 +1,37 @@
 {
- "actualizado": "2027-01-02T01:27:27.851Z",
+ "actualizado": "2027-01-02T08:18:50.157Z",
  "zona_horaria": "America/Bogota",
  "total": 180,
  "items": [
   {
+   "titulo": "Advierten riesgos para la seguridad alimentaria en Honduras",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXJfTDRDZ19ueFhSWE5kR0lKZmZYNFd5MENLWlZVdHVaeExIY0IyVDVqYVlpeFNUMGt1Z2w5MUJfU1JIdFMzdTFzRnN1aG0zeWxSbjY4ZnVtM0pyZko2WGt3UzVZN0Y2SE5scTBtVS13NHk1Q0FWdFl0RGUxb0VBMjBLblNxZWVJRFZINzZqdWpEUl9yRS0zSlpUQWlxQ3Y1azRYZHp3cw?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2027-01-02T04:05:00.000Z",
+   "imagen": "",
+   "tema": "mundo"
+  },
+  {
+   "titulo": "De la granja a la mesa: cómo la ciencia nuclear ayuda a la seguridad alimentaria",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbTBSbXlzdV8yNW1Sc1hVb3REUHgyTHJrckVIU09DUTVRTHk3VU1YTm14dlplLWJYYU5DdnM2RzFzZlN4ZUtzZnhVODVrZVNfdHlMMG95c2ZtSnNlemw2SXBPdjBSYy1vbkQwR1B5QzhXUVRmTWpCX2ZZc2dlMlUtbFRBbGJZTmtvWVpDbmhWb3B3bnJiQnpsRmFGaXJ1bjBoX3hqczZsY0ZkUkZzRHFHT3R1M0xTcUt2eVlQM3JSSXhmelE?oc=5",
+   "fuente": "telegrafo.com.ar",
+   "fecha": "2027-01-02T03:13:36.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
+   "titulo": "Banco de Alimentos Oro Verde supera meta en programa \"Por una Navidad Sin Hambre\"",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelYybFFqNTR3Q2dSalBGaVFyaC1TS2lCdUJYQ2NuS1pScTJ5V2x5akVRS2FvWXFNZl95RUc0LXVsdmRHLUUxcHFjQ280eUVtakFveU5ia3dUdUlPU0hhdExaUGkwZlg5MWtESGVjbGhlMGtjQkN4Q1U2dDJpR1Uwa0l0R19EV0FxcnNRTHVsdVNMdkQ5ZFFSaU5rSHNvUkhSTTUtdTRjNENUWEhFZmt3SlFZWW1CZw?oc=5",
+   "fuente": "XEVT",
+   "fecha": "2027-01-02T00:20:52.000Z",
+   "imagen": "",
+   "tema": "colombia"
+  },
+  {
    "titulo": "“Me declaro en huelga de hambre”: la carta de Epa Colombia desde prisión en la que denuncia ansiedad y depresión | El Colombiano",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPajRLLUtocmdiU2Z5ZVpnUUFxSFB5QUh0aHNKM3I1RUlJMVlTYjhRakhVQTJ0SEJpLVV1aHdlal9VZ0QwWGFXSWNsaEdZckpuUElCcTZ3X3ZVRm5PVnQ0MkgyTHdHRGRZMDM1dzVrTVUzSXYwSUJncldLUHUxbzh3LWxjVlBqOHlQbFlKVlEtZmJ3VUNwcUdZazFSVUlNNjExTzZPakNSOHo1UDdHMFRCRVFOVXV6Q29pQlJ2STNJZ1RhUzZnV21qdkFBaHRoc1h6S0liQXVqbTFTUdIB3wFBVV95cUxPVmdxMTFQRXNSN1dZazU3aU03Q29sbE1zMWk0dkRWQ09QTnVaRlJ1RUZjc2xhVlJiYkUxVi0yd05YSnJNUV9TXzhnejlseVd6ZDZmSmFFS0FfYjdNSVZpS1JHZ1R0YzRZTDRxUVVad1VJQVhybnl6VkVpdHV1UWdVM2RDdUxlTDJSWWtPcGdxckc5aDlsVHVGQjdTU1BIekkxMVFtMEhBcVl1R1FoaldrYkx4d1J1WGZINmkyWE9scWVqdGgxN2c3SnZtV3prWFVTNGNqbjBfZDdlNVJrZUNB?oc=5",
    "fuente": "El Colombiano",
-   "fecha": "2027-01-01T21:17:34.000Z",
+   "fecha": "2027-01-01T21:39:32.000Z",
    "imagen": "",
    "tema": "colombia"
   },
@@ -564,14 +588,6 @@
    "tema": "programas"
   },
   {
-   "titulo": "Se prevé en Japón un aumento repentino en los precios de los alimentos antes de la reducción del impuesto al consumo en abril",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vR0JkX1RLT0tOQU5Id2Nac2h0RXVnMjhiT09xYXRTeHhMd0swNm80LWVQNjRITE9ac3R3VDdVZ0lLTF8xRmFUUUVSZ215RmtjV2tyNzBmZWJOSGxhMlVLU0JSdlM?oc=5",
-   "fuente": "NHKニュース",
-   "fecha": "2026-12-30T04:34:43.000Z",
-   "imagen": "",
-   "tema": "campo"
-  },
-  {
    "titulo": "De las briquetas a la energía solar, y ahora la IA: cómo un secador de alimentos combate el desperdicio en Uganda",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0ZsRzNYRVJRWjNkUlNYODAzZXZkY3FVWWVtV0J5X01SRzZ3RVQtcWQwMjhCZTBLaHB4R29Ya3NVUFg2MThqVXhiMm1BVTh6TmlLTTcxWU5YdE9jMmY4TUNYX3poQzZpSU15ZzJIS3daZlhremhFeXQ3SU9kazhPN2VmTmNoQ0xadkVGMEprLU1aT2hfSkJtb25Ga0ZwVFhoODEyUDFVa0l6NTRYWm9ta19ueVZTV2JUVlhkNVZiaWdrQUNoV1l0UlJKUy1FYWpwVjJUX3BzQTF4Zl9UOHVIUlZ5TU5HbGtLZ0lXZWRnSjY2cFHSAYcCQVVfeXFMTm5HTXlubWJyTVQ1MGc2UVJYbjlPbU9GT0ZXSEZUd0ZHVzd0VlNyVlBJeUNleU5LRVFkNFJRSkdKSHBTQ1VBenlhYXJyVkJUR2JnLTQ5aXdJZE94MmdkNW1kNlRJZHhLT3k5akRqS2FyTHRZZ3hIWlZHWXRCR1FIYUp3MERkSzgtRVI2b1JQT1BueG1yc2s5ZHJUN21qcVNxYTlTOWk3bUt4Tlh1NThKVUdMWVctckpzbDJJZWZIZExiTGo4RGJLU1hzekJld1Q1Z0R1V0o5bVdQT3hUcEVSX3JrbWRuSmpDUTdhRTVNTWtpbDJES3o0ZlBJVi1RVUJjOXl1em1hdnc?oc=5",
    "fuente": "EL PAÍS",
@@ -972,16 +988,16 @@
    "tema": "colombia"
   },
   {
-   "titulo": "Premio Nacional de Innovación Alimentaria distingue a cuatro empresas chilenas",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWJUYTV0alFRRGI3SloxaU5FVGVqQXc4bGZqYkJPRDRXOXNSRlBnQzl4SU5SZXZqU0NHRTYycXNpQ3lubWQ0MGppS3lYZ1ZmWU1ZSDVZODlWZktUWFFYM202azV3c3dEUm9TTnV4bWV1SXpkdkRNeTdvNm5za2RqcWlUTFBGUlE2MmxuQU1qNDR1b1BObFBvcEMwWXpRUHB4eV9RZEYtOUc?oc=5",
+   "titulo": "Xignux concentra su apuesta mexicana en alimentos tras desinversiones millonarias",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXNkaGFXN2ZpUTV3TG5ZZ1phWHNyS01pSkhFaTMxZF9LY29pQTY0YVZKSDdxZUJEbXRTY2NPeG1FMHlWcGpKY0NYOWVBeGpQQUIwd1pGNGtXRkRQNWQ0THhaanp3YlN5TjZ3bWhUMkFjNVZUdFJfZC1feHlBUEJjRTBqb1VETE96ZVNWRGhyblJiRV9hWExrVnFGbWJzSjA0QnZJSVNFeU5NM1Jz?oc=5",
    "fuente": "Food News Latam",
    "fecha": "2026-12-29T14:54:09.000Z",
    "imagen": "",
    "tema": "colombia"
   },
   {
-   "titulo": "Xignux concentra su apuesta mexicana en alimentos tras desinversiones millonarias",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXNkaGFXN2ZpUTV3TG5ZZ1phWHNyS01pSkhFaTMxZF9LY29pQTY0YVZKSDdxZUJEbXRTY2NPeG1FMHlWcGpKY0NYOWVBeGpQQUIwd1pGNGtXRkRQNWQ0THhaanp3YlN5TjZ3bWhUMkFjNVZUdFJfZC1feHlBUEJjRTBqb1VETE96ZVNWRGhyblJiRV9hWExrVnFGbWJzSjA0QnZJSVNFeU5NM1Jz?oc=5",
+   "titulo": "Premio Nacional de Innovación Alimentaria distingue a cuatro empresas chilenas",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWJUYTV0alFRRGI3SloxaU5FVGVqQXc4bGZqYkJPRDRXOXNSRlBnQzl4SU5SZXZqU0NHRTYycXNpQ3lubWQ0MGppS3lYZ1ZmWU1ZSDVZODlWZktUWFFYM202azV3c3dEUm9TTnV4bWV1SXpkdkRNeTdvNm5za2RqcWlUTFBGUlE2MmxuQU1qNDR1b1BObFBvcEMwWXpRUHB4eV9RZEYtOUc?oc=5",
    "fuente": "Food News Latam",
    "fecha": "2026-12-29T14:54:09.000Z",
    "imagen": "",
@@ -1284,6 +1300,14 @@
    "tema": "campo"
   },
   {
+   "titulo": "Se prevé en Japón un aumento repentino en los precios de los alimentos antes de la reducción del impuesto al consumo en abril",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vR0JkX1RLT0tOQU5Id2Nac2h0RXVnMjhiT09xYXRTeHhMd0swNm80LWVQNjRITE9ac3R3VDdVZ0lLTF8xRmFUUUVSZ215RmtjV2tyNzBmZWJOSGxhMlVLU0JSdlM?oc=5",
+   "fuente": "NHKニュース",
+   "fecha": "2026-12-29T11:06:00.000Z",
+   "imagen": "",
+   "tema": "campo"
+  },
+  {
    "titulo": "FAO: el agro impulsa a Manuel Otero y el Gobierno todavía no lo postula",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3EtTWpOTlNIM3FuYlY2bFVUV2pUWDl6WnRhemljWmxxd1ljZ1c5NDRTTk5pZkQyTDJNUmViMEpyeUpvUXZ0ZjRrSzl5X05aSWpSZ3dNWDE2Uk5zUlItS0liYl9STzVfU0lUbGg4QkNMR0djQ1lPaWJTT2ppeEJmM2t1YWNrMlFReEJ2M0gwM3Nrc1pBdVVYVklaVWt3SE42X2piLXJQLVk3a3VYaEQ3NEpnaWZVaWpD?oc=5",
    "fuente": "Agroempresario",
@@ -1418,30 +1442,6 @@
    "fecha": "2026-12-28T20:47:17.000Z",
    "imagen": "",
    "tema": "campo"
-  },
-  {
-   "titulo": "La inflación en Cali llegó al 6,68 % y lideró costo de alimentos",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXFWN2ZGMEllOWRGenJwZTVqXzdMQjJlYWFFT3RBbWJsRVB0eVQ4Q3JzaXZ0YjFwSW9tWEc3NGtmVkROSkJwZWxiZlQ3OTdwRlFmNDlQNUFFaHZWaVA0VHVXMjk3ak5SV2MxcW14aFFjR2F3M2Z4LXh6eDdYSWliRkJ0NG5fLWR1UW55RVJRWkVXNzFYbVHSAaABQVVfeXFMT010WE5HMl8xb3VudzRaRDREbUtEbmZxd3l1UnMxVkxKTHYzeVVrY1N2UDFTY3BteWMwQ241NWxlWms0WkJ5VlM2RGdtMU5rN3ZldC11amxLN1o3V3VyWGJVbVBVUUItWlhTVXJKRVhMRXRSYWNBMDNQU3IzWFhOcnRlRUYteVppRE4zWU5pajhYN2ZJSEFoYlVTeS1DaGdqMQ?oc=5",
-   "fuente": "Diario Occidente",
-   "fecha": "2026-12-28T20:40:00.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Crisis del Mapocho: Chomali presenta medidas para proteger la salud, los alimentos y el medio ambiente",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORklpMWNyc2FnWTNVUG51dFBodGVscmdsOTd1LWR0N3F5WlBiUFZwM2QzOC0wOXBpc3ltQXc3TU1GdzR5dzBxMmVzZ0xhM2o4SHkwY2ZXM1pfMGIyNW5mY2QtZ1hBM0ZPUjVVbUJ6ZHVYc1UwQ0xNcWRBS0VhdEtWTnJ0VjBjbHBBRU84TThTWmZUakZMWnFmdFBZME1oTDBISG5VU0Y0b3VMZi1WS3d4NUxtRTNqVC1Xekw2RzByV3Y5YWZOaUFDeTgzNzZ0LXlmVWI2a1J3MHBkc28?oc=5",
-   "fuente": "Canal 9 Bío Bío Televisión",
-   "fecha": "2026-12-28T20:34:09.000Z",
-   "imagen": "",
-   "tema": "colombia"
-  },
-  {
-   "titulo": "Alimentos en Colombia cerrarían el año con importantes alzas: estos son los productos que más encarecen la canasta familiar",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2pDa0hYdVlsLVNMWEZ4TktJUjl1UHhacFhLdVc3aFJSWS1TMWZzTm03c3hlcC1jRmN2ajlKWWNaeE5jbGJJTzNZNml1MnpPeWdaZXhjc0NYUDZMWVZaeVRubEEwTzR3UzdXQXFENTR6dWtVUXBYcmhwVUNhNkJvQl9WUjhNSFRsZkYxZV9CRkx5THpUeENrNVVBQUFmQWlxWHNHQkNVdHFxQTVmQndkV3ZWRnQ4el9uTTB4ams0TmZ5WWszZ2J6ZTJIVHNvNFpfX1I1RjFTXy1vV1hiNVlGeGl2WkZTZDJOMERRbzZPTUowMEVJcEhRT216Z9IBlgJBVV95cUxOUGxVVjJ1NmNrZXF3enhVdXNyVU1UXzN0MGh5a3V1T2UwRWFHd0lueVM5ZHNEU2FEdFA3UWhSSGp4Qk9tWUpaaVA4dUNadzl2WXZZWEJWMWoyT1hoZ3Z2Rnd0ZHR2MDVINXcybW15ZExRek5VcXp1VGxmOVl0ODczYW1VYThVVjlqcGVkYTFVNmxVWldvSWhVOW9wSkV6dkxtM1J6Q3BEMXJTSGVhS0VEanFNWnZud1ZDN0VaTExuQTV5Qkk0Z1YyVkFCX1ltaWwzYnBfUGo0RFZfTEN4UG1IRm4zcVp3VTY1MW9GVGZIM1RMbFRIWE9xSlJ1N3Vud0pONzNxeDBhVjVWTno5OWZPN2xZQnBZZw?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T20:14:00.000Z",
-   "imagen": "",
-   "tema": "programas"
   }
  ]
 }
